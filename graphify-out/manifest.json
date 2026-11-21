@@ -1,0 +1,2924 @@
+{
+  "clean_data/forums/100_Block_Build_Warrior.md": {
+    "mtime": 1795005486.2049708,
+    "seen": 1795027547.996455,
+    "ast_hash": "366d077d2ed28e829946b74d0b88b959",
+    "semantic_hash": "366d077d2ed28e829946b74d0b88b959"
+  },
+  "clean_data/forums/100_Specialist_Build_Rogue.md": {
+    "mtime": 1795005486.211964,
+    "seen": 1795027547.9967806,
+    "ast_hash": "ff8c6960faab6560b5fedd4a4479dd73",
+    "semantic_hash": "ff8c6960faab6560b5fedd4a4479dd73"
+  },
+  "clean_data/forums/18_Build_Putrefactive_Pellet_build_for_Rogues.md": {
+    "mtime": 1795005486.2340646,
+    "seen": 1795027547.9967806,
+    "ast_hash": "46e663a84275e532e32cc1f7e79734db",
+    "semantic_hash": "46e663a84275e532e32cc1f7e79734db"
+  },
+  "clean_data/forums/2024-_Professional_hireling__Pvm_-_Max_Adventure_-_floor_8k.md": {
+    "mtime": 1795005486.2438335,
+    "seen": 1795027547.9967806,
+    "ast_hash": "f5692291771ac32c766ff4cc8643c47a",
+    "semantic_hash": "f5692291771ac32c766ff4cc8643c47a"
+  },
+  "clean_data/forums/2025-_pve_warrior_hireling.md": {
+    "mtime": 1795005486.2478726,
+    "seen": 1795027547.9967806,
+    "ast_hash": "0ce3a3ec04bbaaf3d75a85bc6e6efd6e",
+    "semantic_hash": "0ce3a3ec04bbaaf3d75a85bc6e6efd6e"
+  },
+  "clean_data/forums/2026-_PVE-_All_about_Floor_14250.md": {
+    "mtime": 1795005486.2510507,
+    "seen": 1795027547.9967806,
+    "ast_hash": "312709166d56e5ed802cc9a57db3ff42",
+    "semantic_hash": "312709166d56e5ed802cc9a57db3ff42"
+  },
+  "clean_data/forums/21_Krakens_Health_Warrior_Build_-PVP.md": {
+    "mtime": 1795005486.2553897,
+    "seen": 1795027547.9967806,
+    "ast_hash": "7d6ed67d245fd3e5ee5b0e075ce95a15",
+    "semantic_hash": "7d6ed67d245fd3e5ee5b0e075ce95a15"
+  },
+  "clean_data/forums/21_PoisonScream_-_Rogue_Build_By_Conquest.md": {
+    "mtime": 1795005486.2579334,
+    "seen": 1795027547.9967806,
+    "ast_hash": "4b9917483b3f492c14ae6dee027158a7",
+    "semantic_hash": "4b9917483b3f492c14ae6dee027158a7"
+  },
+  "clean_data/forums/25_The_Running_Poison_Warrior_-_PvE_build.md": {
+    "mtime": 1795005486.2626557,
+    "seen": 1795027547.9967806,
+    "ast_hash": "a4cced65da6713625a823a61940e4f4e",
+    "semantic_hash": "a4cced65da6713625a823a61940e4f4e"
+  },
+  "clean_data/forums/3000_TeaCups_SandBox_Build.md": {
+    "mtime": 1795005486.2661273,
+    "seen": 1795027547.9967806,
+    "ast_hash": "3e708228f76610e2eedf09a2eeae6533",
+    "semantic_hash": "3e708228f76610e2eedf09a2eeae6533"
+  },
+  "clean_data/forums/30_List_of_useless_affixes_in_arena_2017.md": {
+    "mtime": 1795005486.2690847,
+    "seen": 1795027547.9967806,
+    "ast_hash": "d2c1a44f449aadcc246a3c4edd116b86",
+    "semantic_hash": "d2c1a44f449aadcc246a3c4edd116b86"
+  },
+  "clean_data/forums/4_mythic_hood_and_staffs.md": {
+    "mtime": 1795005486.271113,
+    "seen": 1795027547.9967806,
+    "ast_hash": "52d869851a6c94a7bb47147be23c0f9e",
+    "semantic_hash": "52d869851a6c94a7bb47147be23c0f9e"
+  },
+  "clean_data/forums/APS_vs_CD_what_is_more_important.md": {
+    "mtime": 1795005486.3654106,
+    "seen": 1795027547.9967806,
+    "ast_hash": "051d70eae7cd4a15776e71e78e750726",
+    "semantic_hash": "051d70eae7cd4a15776e71e78e750726"
+  },
+  "clean_data/forums/ATHENA_CHLOE_FROZEN_BLADE_build.md": {
+    "mtime": 1795005486.4223466,
+    "seen": 1795027547.9967806,
+    "ast_hash": "968d56506f2cf759aa607aa3cb55c199",
+    "semantic_hash": "968d56506f2cf759aa607aa3cb55c199"
+  },
+  "clean_data/forums/A_Beginners_Build_For_Beginners.md": {
+    "mtime": 1795005486.276147,
+    "seen": 1795027547.9967806,
+    "ast_hash": "a1babff4c0b07cb4c932731baf052842",
+    "semantic_hash": "a1babff4c0b07cb4c932731baf052842"
+  },
+  "clean_data/forums/A_Guide_to_Building.md": {
+    "mtime": 1795005486.2817154,
+    "seen": 1795027547.9967806,
+    "ast_hash": "c9e7b8fe732fd46f1a1720ccc4a2af36",
+    "semantic_hash": "c9e7b8fe732fd46f1a1720ccc4a2af36"
+  },
+  "clean_data/forums/A_PvP_tip_for_using_Elements_set_in_Arena.md": {
+    "mtime": 1795005486.2906075,
+    "seen": 1795027547.9967806,
+    "ast_hash": "a71679c33959bf60dd45850c259f0eff",
+    "semantic_hash": "a71679c33959bf60dd45850c259f0eff"
+  },
+  "clean_data/forums/A_Rogue_build_for_share.md": {
+    "mtime": 1795005486.2941523,
+    "seen": 1795027547.9967806,
+    "ast_hash": "434f019c8454557fa5cd834b132b261c",
+    "semantic_hash": "434f019c8454557fa5cd834b132b261c"
+  },
+  "clean_data/forums/A_little_tip_to_get_some_dust.md": {
+    "mtime": 1795005486.2837222,
+    "seen": 1795027547.9967806,
+    "ast_hash": "17cdacb496f51a7bc1ee558b8309c18c",
+    "semantic_hash": "17cdacb496f51a7bc1ee558b8309c18c"
+  },
+  "clean_data/forums/A_newbie_quide_to_leveling_from_a_newbie__level_96_after_7_days.md": {
+    "mtime": 1795005486.2885053,
+    "seen": 1795027547.9967806,
+    "ast_hash": "c6b20622994ef85cd376f27826f694d1",
+    "semantic_hash": "c6b20622994ef85cd376f27826f694d1"
+  },
+  "clean_data/forums/A_warrior_build.md": {
+    "mtime": 1795005486.2976513,
+    "seen": 1795027547.9967806,
+    "ast_hash": "0148da7b811ceafcde4a11abd1e96e32",
+    "semantic_hash": "0148da7b811ceafcde4a11abd1e96e32"
+  },
+  "clean_data/forums/About_Seven_Deadly_Sin_Set.md": {
+    "mtime": 1795005486.300688,
+    "seen": 1795027547.9967806,
+    "ast_hash": "87509876559772387fc32ff6f8c641cb",
+    "semantic_hash": "87509876559772387fc32ff6f8c641cb"
+  },
+  "clean_data/forums/About_the_Guides_category.md": {
+    "mtime": 1795005486.3036864,
+    "seen": 1795027547.9967806,
+    "ast_hash": "77b53783f455000d87d7b62aa225b256",
+    "semantic_hash": "77b53783f455000d87d7b62aa225b256"
+  },
+  "clean_data/forums/Accomplished_A_Beginners_First_Perk.md": {
+    "mtime": 1795005486.3097386,
+    "seen": 1795027547.9967806,
+    "ast_hash": "7b74c71b5e5529b32cee670d828f8ac4",
+    "semantic_hash": "7b74c71b5e5529b32cee670d828f8ac4"
+  },
+  "clean_data/forums/Add_your_game_tips_here.md": {
+    "mtime": 1795005486.3143706,
+    "seen": 1795027547.9967806,
+    "ast_hash": "dffb39ede6b9b1d65130b6ad088289e0",
+    "semantic_hash": "dffb39ede6b9b1d65130b6ad088289e0"
+  },
+  "clean_data/forums/Affixes.md": {
+    "mtime": 1795005486.3178687,
+    "seen": 1795027547.9967806,
+    "ast_hash": "0372c7e5873c2ed8b8b5690f19df31f0",
+    "semantic_hash": "0372c7e5873c2ed8b8b5690f19df31f0"
+  },
+  "clean_data/forums/Aftermath_Meteor_Build_Wizard.md": {
+    "mtime": 1795005486.3244183,
+    "seen": 1795027547.9967806,
+    "ast_hash": "e7389e1e1e84cd071cc8d4cbb342d759",
+    "semantic_hash": "e7389e1e1e84cd071cc8d4cbb342d759"
+  },
+  "clean_data/forums/Aftermath_in_rouge.md": {
+    "mtime": 1795005486.3213422,
+    "seen": 1795027547.9967806,
+    "ast_hash": "d2b9b943a2042b7d485b2b15b358d946",
+    "semantic_hash": "d2b9b943a2042b7d485b2b15b358d946"
+  },
+  "clean_data/forums/Angelic_and_Demolic_slot.md": {
+    "mtime": 1795005486.3285363,
+    "seen": 1795027547.9967806,
+    "ast_hash": "6fccd998a1d1d503d40b767161ff90bc",
+    "semantic_hash": "6fccd998a1d1d503d40b767161ff90bc"
+  },
+  "clean_data/forums/Angelic_sets.md": {
+    "mtime": 1795005486.33169,
+    "seen": 1795027547.9967806,
+    "ast_hash": "04d16bd443022727e226dcc4b61fa860",
+    "semantic_hash": "04d16bd443022727e226dcc4b61fa860"
+  },
+  "clean_data/forums/Another_stupid_question.md": {
+    "mtime": 1795005486.3346934,
+    "seen": 1795027547.9967806,
+    "ast_hash": "2508a896de580cb983cc8aca9bc538bc",
+    "semantic_hash": "2508a896de580cb983cc8aca9bc538bc"
+  },
+  "clean_data/forums/Any_good_pve_whirlwind_builds.md": {
+    "mtime": 1795005486.337729,
+    "seen": 1795027547.9967806,
+    "ast_hash": "d1b422c6cf6e5e75be7442d6f206bd21",
+    "semantic_hash": "d1b422c6cf6e5e75be7442d6f206bd21"
+  },
+  "clean_data/forums/Any_one_have_latest_build_of_boomerang.md": {
+    "mtime": 1795005486.340809,
+    "seen": 1795027547.9967806,
+    "ast_hash": "923830301584662724a697868c9a9bfb",
+    "semantic_hash": "923830301584662724a697868c9a9bfb"
+  },
+  "clean_data/forums/Any_one_know_where_i_can_find_that_ceberial_vortex.md": {
+    "mtime": 1795005486.343623,
+    "seen": 1795027547.9967806,
+    "ast_hash": "8e3ec532f8a3512892b5284791995a5e",
+    "semantic_hash": "8e3ec532f8a3512892b5284791995a5e"
+  },
+  "clean_data/forums/Any_suggestions_for_this_guys.md": {
+    "mtime": 1795005486.3491452,
+    "seen": 1795027547.9967806,
+    "ast_hash": "fcd05d3e2f3d5da92792400bc5518b52",
+    "semantic_hash": "fcd05d3e2f3d5da92792400bc5518b52"
+  },
+  "clean_data/forums/Aphrodite_Dagger_prototype.md": {
+    "mtime": 1795005486.3521733,
+    "seen": 1795027547.9967806,
+    "ast_hash": "d4554872e4952ada4ccb07d1c2aa6e2f",
+    "semantic_hash": "d4554872e4952ada4ccb07d1c2aa6e2f"
+  },
+  "clean_data/forums/Are_these_enchants_possible_on_non_legend_gear.md": {
+    "mtime": 1795005486.3701448,
+    "seen": 1795027547.9967806,
+    "ast_hash": "1f0bb7fa18544d4a86f9cb1361a3b841",
+    "semantic_hash": "1f0bb7fa18544d4a86f9cb1361a3b841"
+  },
+  "clean_data/forums/Are_these_stackable.md": {
+    "mtime": 1795005486.3726811,
+    "seen": 1795027547.9967806,
+    "ast_hash": "eab25d6abec7af86d6c3251af3b2b9c7",
+    "semantic_hash": "eab25d6abec7af86d6c3251af3b2b9c7"
+  },
+  "clean_data/forums/Arena_Build_Guide_Cuzegs_Meteor_God_Wizard.md": {
+    "mtime": 1795005486.3891788,
+    "seen": 1795027547.9967806,
+    "ast_hash": "268a7843c697f0c8a6757880425dd655",
+    "semantic_hash": "268a7843c697f0c8a6757880425dd655"
+  },
+  "clean_data/forums/Ascendant_Set_For_Beginners.md": {
+    "mtime": 1795005486.394837,
+    "seen": 1795027547.9967806,
+    "ast_hash": "04c56162e32aebb676877f410d994659",
+    "semantic_hash": "04c56162e32aebb676877f410d994659"
+  },
+  "clean_data/forums/Ascendingperks_help.md": {
+    "mtime": 1795005486.3978488,
+    "seen": 1795027547.9967806,
+    "ast_hash": "d5308c5267472df5b20dab9f48cf777b",
+    "semantic_hash": "d5308c5267472df5b20dab9f48cf777b"
+  },
+  "clean_data/forums/Ascension_Rush_Exp.md": {
+    "mtime": 1795005486.401892,
+    "seen": 1795027547.9967806,
+    "ast_hash": "3d9e82018a1cbdd1ea98052fea10e08e",
+    "semantic_hash": "3d9e82018a1cbdd1ea98052fea10e08e"
+  },
+  "clean_data/forums/Ascension_stats.md": {
+    "mtime": 1795005486.404006,
+    "seen": 1795027547.9967806,
+    "ast_hash": "4c9e19a73128698704c7379ad078ed78",
+    "semantic_hash": "4c9e19a73128698704c7379ad078ed78"
+  },
+  "clean_data/forums/Asending.md": {
+    "mtime": 1795005486.4065444,
+    "seen": 1795027547.9967806,
+    "ast_hash": "3c1b7356668bbf0cbaff347156206aa8",
+    "semantic_hash": "3c1b7356668bbf0cbaff347156206aa8"
+  },
+  "clean_data/forums/Astral_Wizard.md": {
+    "mtime": 1795005486.4147623,
+    "seen": 1795027547.9967806,
+    "ast_hash": "c8ec784e97792a36cfbcc629367422d8",
+    "semantic_hash": "c8ec784e97792a36cfbcc629367422d8"
+  },
+  "clean_data/forums/AxizWizard_ITEM_BUILD_with_GamePlay.md": {
+    "mtime": 1795005486.430682,
+    "seen": 1795027547.9967806,
+    "ast_hash": "4b39770a23c6772ceb20c7d40a3402f7",
+    "semantic_hash": "4b39770a23c6772ceb20c7d40a3402f7"
+  },
+  "clean_data/forums/Ayuda_A_nuevo.md": {
+    "mtime": 1795005486.4336822,
+    "seen": 1795027547.9967806,
+    "ast_hash": "e75c799477c0c13f34b40328ee2f53ba",
+    "semantic_hash": "e75c799477c0c13f34b40328ee2f53ba"
+  },
+  "clean_data/forums/BUILDHi_got_a_CF_build_for_you_guys_This_still_kills_enemies_on_floors_1300_easily.md": {
+    "mtime": 1795005486.785974,
+    "seen": 1795027547.9967806,
+    "ast_hash": "f28abd19388111c2b2faa0b6880e8327",
+    "semantic_hash": "f28abd19388111c2b2faa0b6880e8327"
+  },
+  "clean_data/forums/BUILDThe_Annoying_Warrior.md": {
+    "mtime": 1795005486.812461,
+    "seen": 1795027547.9967806,
+    "ast_hash": "b83d22df1d06256493ce349b5b4afe95",
+    "semantic_hash": "b83d22df1d06256493ce349b5b4afe95"
+  },
+  "clean_data/forums/BUILD_170_Scattershot_Bow_Rogue.md": {
+    "mtime": 1795005486.5306325,
+    "seen": 1795027547.9967806,
+    "ast_hash": "b5575ed4cf393e110e6d683b805b14e9",
+    "semantic_hash": "b5575ed4cf393e110e6d683b805b14e9"
+  },
+  "clean_data/forums/BUILD_170_Scattershot_Rogue.md": {
+    "mtime": 1795005486.540195,
+    "seen": 1795027547.9967806,
+    "ast_hash": "7bed46acb8bdb91e43037d08f8bd5f6e",
+    "semantic_hash": "7bed46acb8bdb91e43037d08f8bd5f6e"
+  },
+  "clean_data/forums/BUILD_Dieter_-_Avatars_Patrol.md": {
+    "mtime": 1795005486.566797,
+    "seen": 1795027547.9967806,
+    "ast_hash": "d586bd5574cde41abc3912d2cab88975",
+    "semantic_hash": "d586bd5574cde41abc3912d2cab88975"
+  },
+  "clean_data/forums/BUILD_Dieter_-_Gyroscopic_Slug.md": {
+    "mtime": 1795005486.5861108,
+    "seen": 1795027547.9967806,
+    "ast_hash": "c2a654d950f396ce5feb7a7a4e929c86",
+    "semantic_hash": "c2a654d950f396ce5feb7a7a4e929c86"
+  },
+  "clean_data/forums/BUILD_Dieter_-_Jewish_Gunner.md": {
+    "mtime": 1795005486.604677,
+    "seen": 1795027547.9967806,
+    "ast_hash": "b698efed46a98227cb02da45a68e3479",
+    "semantic_hash": "b698efed46a98227cb02da45a68e3479"
+  },
+  "clean_data/forums/BUILD_Dieter_-_Orichalcum_Fortress.md": {
+    "mtime": 1795005486.6104586,
+    "seen": 1795027547.9967806,
+    "ast_hash": "e6af6c3056dffa696c4ff8f45a49ac6f",
+    "semantic_hash": "e6af6c3056dffa696c4ff8f45a49ac6f"
+  },
+  "clean_data/forums/BUILD_Max_Damage.md": {
+    "mtime": 1795005486.6377203,
+    "seen": 1795027547.9967806,
+    "ast_hash": "4ad1b9288d73e0a04d6d9204d326a5ff",
+    "semantic_hash": "4ad1b9288d73e0a04d6d9204d326a5ff"
+  },
+  "clean_data/forums/BUILD_Nadroji_luck.md": {
+    "mtime": 1795005486.641737,
+    "seen": 1795027547.9967806,
+    "ast_hash": "5b9ae39702cf75815f1b31f5bba051f2",
+    "semantic_hash": "5b9ae39702cf75815f1b31f5bba051f2"
+  },
+  "clean_data/forums/BUILD_PVE_KABOOM_Backflip_Rogue_Build_THE_BOMBING_MACHINE.md": {
+    "mtime": 1795005486.657706,
+    "seen": 1795027547.9967806,
+    "ast_hash": "8486f06ca54fc21cd600bfcbab4ff5ce",
+    "semantic_hash": "8486f06ca54fc21cd600bfcbab4ff5ce"
+  },
+  "clean_data/forums/BUILD_PVP_DQ_20_Rogue.md": {
+    "mtime": 1795005486.662261,
+    "seen": 1795027547.9967806,
+    "ast_hash": "77b3e1a0167e347fae37e964ebc56f05",
+    "semantic_hash": "77b3e1a0167e347fae37e964ebc56f05"
+  },
+  "clean_data/forums/BUILD_Redrum_Warrior.md": {
+    "mtime": 1795005486.691641,
+    "seen": 1795027547.9967806,
+    "ast_hash": "79b24b91fe5a8feaac44cefbfed390fc",
+    "semantic_hash": "79b24b91fe5a8feaac44cefbfed390fc"
+  },
+  "clean_data/forums/BUILD_UPDATED__WIZARD_meteorstealth_dmg_upto_4998B.md": {
+    "mtime": 1795005486.7326784,
+    "seen": 1795027547.9967806,
+    "ast_hash": "89f2af760e6ebe7d68f3371eb559f82b",
+    "semantic_hash": "89f2af760e6ebe7d68f3371eb559f82b"
+  },
+  "clean_data/forums/BUILD_Warrior_Spells_with_updated_video_link_as_of_Aug312015.md": {
+    "mtime": 1795005486.746248,
+    "seen": 1795027547.9967806,
+    "ast_hash": "0d3b7b9724e4a9a98cfce3267af6be49",
+    "semantic_hash": "0d3b7b9724e4a9a98cfce3267af6be49"
+  },
+  "clean_data/forums/BUILD_Warrior_ultimate.md": {
+    "mtime": 1795005486.7497802,
+    "seen": 1795027547.9967806,
+    "ast_hash": "fb4d96325126f289764529e62e766227",
+    "semantic_hash": "fb4d96325126f289764529e62e766227"
+  },
+  "clean_data/forums/BUILD_Wizard_-_Prismatic_Plaguebearer.md": {
+    "mtime": 1795005486.767897,
+    "seen": 1795027547.9967806,
+    "ast_hash": "83a466f35fa0d2c745bd08dc1b3341c2",
+    "semantic_hash": "83a466f35fa0d2c745bd08dc1b3341c2"
+  },
+  "clean_data/forums/BUILD_Wizard_Living_Sentry_cronos1234.md": {
+    "mtime": 1795005486.777928,
+    "seen": 1795027547.9967806,
+    "ast_hash": "327baafd52c9f0bd0a51224bfc8e0055",
+    "semantic_hash": "327baafd52c9f0bd0a51224bfc8e0055"
+  },
+  "clean_data/forums/BUILD_mana_tanker_wizard.md": {
+    "mtime": 1795005486.63397,
+    "seen": 1795027547.9967806,
+    "ast_hash": "35a054955be3c78637a1d1fbb2fd12ca",
+    "semantic_hash": "35a054955be3c78637a1d1fbb2fd12ca"
+  },
+  "clean_data/forums/Badwolfs_old_Newbie_Chimera_builds_revisited__give_me_a_break_I_had_only_been_playing_a_month.md": {
+    "mtime": 1795005486.4452922,
+    "seen": 1795027547.9967806,
+    "ast_hash": "c95347e48be99144cd713aa294566363",
+    "semantic_hash": "c95347e48be99144cd713aa294566363"
+  },
+  "clean_data/forums/Barrage_Gatling_Build_Wizard.md": {
+    "mtime": 1795005486.449863,
+    "seen": 1795027547.9967806,
+    "ast_hash": "a3a1b751d6e3bd7cee488424bc84c5f5",
+    "semantic_hash": "a3a1b751d6e3bd7cee488424bc84c5f5"
+  },
+  "clean_data/forums/Base_on_Finlock_PVP_AI.md": {
+    "mtime": 1795005486.4523466,
+    "seen": 1795027547.9967806,
+    "ast_hash": "ff26dd01a6dbed1a3a89cfed571d6a19",
+    "semantic_hash": "ff26dd01a6dbed1a3a89cfed571d6a19"
+  },
+  "clean_data/forums/Battle_mage_wizardwstelth_skill_and_mteor_proc.md": {
+    "mtime": 1795005486.4555416,
+    "seen": 1795027547.9967806,
+    "ast_hash": "0aabc3e801cd5d70495ca2b2aef327b5",
+    "semantic_hash": "0aabc3e801cd5d70495ca2b2aef327b5"
+  },
+  "clean_data/forums/Beat_the_top_1_in_legit_league_with_Deadly_Cage_wiz.md": {
+    "mtime": 1795005486.4593625,
+    "seen": 1795027547.9967806,
+    "ast_hash": "47d8a587db619ad5e13943f328db4a95",
+    "semantic_hash": "47d8a587db619ad5e13943f328db4a95"
+  },
+  "clean_data/forums/Beginners_guide_to_exploiting_free_monster_boosts_Thanks_to_R2K.md": {
+    "mtime": 1795005486.4633763,
+    "seen": 1795027547.9967806,
+    "ast_hash": "bc1919380de60057044bcb948fd47c58",
+    "semantic_hash": "bc1919380de60057044bcb948fd47c58"
+  },
+  "clean_data/forums/Berserker_Bleed_Build.md": {
+    "mtime": 1795005486.4653797,
+    "seen": 1795027547.9967806,
+    "ast_hash": "7c9a5fbd34d7b36229323335f31b8e1c",
+    "semantic_hash": "7c9a5fbd34d7b36229323335f31b8e1c"
+  },
+  "clean_data/forums/Best_Build_for_rogue.md": {
+    "mtime": 1795005486.47094,
+    "seen": 1795027547.9967806,
+    "ast_hash": "34f00df33e61a582cc32d360d40faede",
+    "semantic_hash": "34f00df33e61a582cc32d360d40faede"
+  },
+  "clean_data/forums/Best_way_to_farm_gold.md": {
+    "mtime": 1795005486.473974,
+    "seen": 1795027547.9967806,
+    "ast_hash": "ff67a2216fb363558ef7e8880c2ffaf2",
+    "semantic_hash": "ff67a2216fb363558ef7e8880c2ffaf2"
+  },
+  "clean_data/forums/Bleed_Chance.md": {
+    "mtime": 1795005486.4780238,
+    "seen": 1795027547.9967806,
+    "ast_hash": "27371d0d461df2684d47d37ed754de75",
+    "semantic_hash": "27371d0d461df2684d47d37ed754de75"
+  },
+  "clean_data/forums/Block_on_armor.md": {
+    "mtime": 1795005486.4815147,
+    "seen": 1795027547.9967806,
+    "ast_hash": "609e43e8134a31115144fc89f5f3a5aa",
+    "semantic_hash": "609e43e8134a31115144fc89f5f3a5aa"
+  },
+  "clean_data/forums/Blood_Magic_30.md": {
+    "mtime": 1795005486.4845276,
+    "seen": 1795027547.9967806,
+    "ast_hash": "6757ec0b8de80104cb521456afddf88a",
+    "semantic_hash": "6757ec0b8de80104cb521456afddf88a"
+  },
+  "clean_data/forums/Blood_Magic__Equality.md": {
+    "mtime": 1795005486.490513,
+    "seen": 1795027547.9967806,
+    "ast_hash": "3e5ae081d5422d7c470fddcbd12a5ca3",
+    "semantic_hash": "3e5ae081d5422d7c470fddcbd12a5ca3"
+  },
+  "clean_data/forums/Bloodmagic__MP_Reduce.md": {
+    "mtime": 1795005486.4938645,
+    "seen": 1795027547.9967806,
+    "ast_hash": "a2949ae6fe5c259604d631f2e695f6b3",
+    "semantic_hash": "a2949ae6fe5c259604d631f2e695f6b3"
+  },
+  "clean_data/forums/Breaking_Down_the_DPS_formula.md": {
+    "mtime": 1795005486.5069056,
+    "seen": 1795027547.9967806,
+    "ast_hash": "e67b9b4c6e7f039831af49777cc2367f",
+    "semantic_hash": "e67b9b4c6e7f039831af49777cc2367f"
+  },
+  "clean_data/forums/Breaking_Down_the_DPS_formula_PVP_version.md": {
+    "mtime": 1795005486.5155709,
+    "seen": 1795027547.9967806,
+    "ast_hash": "1201819a9156a6294b8fcce728d283ea",
+    "semantic_hash": "1201819a9156a6294b8fcce728d283ea"
+  },
+  "clean_data/forums/BuildRoguePvP_Flamin_Whirlwhind_of_Craftiness.md": {
+    "mtime": 1795005486.8051143,
+    "seen": 1795027547.9967806,
+    "ast_hash": "99e63d6433a9fb59afe92f10e871dc8e",
+    "semantic_hash": "99e63d6433a9fb59afe92f10e871dc8e"
+  },
+  "clean_data/forums/BuildRogue_Frozen-Chakram.md": {
+    "mtime": 1795005486.797967,
+    "seen": 1795027547.9967806,
+    "ast_hash": "5869731362d91f10b995bd2dcb35dfb0",
+    "semantic_hash": "5869731362d91f10b995bd2dcb35dfb0"
+  },
+  "clean_data/forums/BuildUltimate_Zilvias_Ninja_Strike.md": {
+    "mtime": 1795005486.8316405,
+    "seen": 1795027547.9967806,
+    "ast_hash": "3d9686354487b897448512633294af0f",
+    "semantic_hash": "3d9686354487b897448512633294af0f"
+  },
+  "clean_data/forums/Build_0riel_-_Astral_projection_endgame_wizard.md": {
+    "mtime": 1795005486.521421,
+    "seen": 1795027547.9967806,
+    "ast_hash": "6e4eca33f3cc606cbdf06bbc38aa79cb",
+    "semantic_hash": "6e4eca33f3cc606cbdf06bbc38aa79cb"
+  },
+  "clean_data/forums/Build_Arrow_Multi-Piercer_w_gameplay_video.md": {
+    "mtime": 1795005486.553639,
+    "seen": 1795027547.9967806,
+    "ast_hash": "6a634313eceaf1f44693bfa38121f230",
+    "semantic_hash": "6a634313eceaf1f44693bfa38121f230"
+  },
+  "clean_data/forums/Build_Chakram_Poison_245_video_fl_2k.md": {
+    "mtime": 1795005486.5571454,
+    "seen": 1795027547.9967806,
+    "ast_hash": "49539e68be52301274d9bc9cdc9c6b16",
+    "semantic_hash": "49539e68be52301274d9bc9cdc9c6b16"
+  },
+  "clean_data/forums/Build_Flash_Farmer_-_Rogue_with_Wizard_Hireling_-_1012_Gold_Find_1012_Luck_350_Item_Drop_with_Nadroji_Crystalline_and_Et.md": {
+    "mtime": 1795005486.6168075,
+    "seen": 1795027547.9967806,
+    "ast_hash": "c531b3cb54df3bb58c0a28ab8ae5e436",
+    "semantic_hash": "c531b3cb54df3bb58c0a28ab8ae5e436"
+  },
+  "clean_data/forums/Build_Ice_Throwing.md": {
+    "mtime": 1795005486.628862,
+    "seen": 1795027547.9967806,
+    "ast_hash": "d5b1906b573e7801fd8d51a857242d90",
+    "semantic_hash": "d5b1906b573e7801fd8d51a857242d90"
+  },
+  "clean_data/forums/Build_Plagued_Tanker.md": {
+    "mtime": 1795005486.6469576,
+    "seen": 1795027547.9967806,
+    "ast_hash": "a02d4b845cf37001738f09093463401a",
+    "semantic_hash": "a02d4b845cf37001738f09093463401a"
+  },
+  "clean_data/forums/Build_Plagued_tanker_v2.md": {
+    "mtime": 1795005486.6511939,
+    "seen": 1795027547.9967806,
+    "ast_hash": "e9c3f4f391d39e435c3b8dc1cf9fcb0a",
+    "semantic_hash": "e9c3f4f391d39e435c3b8dc1cf9fcb0a"
+  },
+  "clean_data/forums/Build_Rogue_-_Flash_Farmer_-_Max_Gold_Find_Item_Find_Luck_with_Crystalline_Eternal_and_Nadroji_Set_Affix_Mythic_3_Level_.md": {
+    "mtime": 1795005486.7027175,
+    "seen": 1795027547.9967806,
+    "ast_hash": "db3439767e04a3fd25ae0258545da27c",
+    "semantic_hash": "db3439767e04a3fd25ae0258545da27c"
+  },
+  "clean_data/forums/Build_The_Orient_Express.md": {
+    "mtime": 1795005486.712075,
+    "seen": 1795027547.9967806,
+    "ast_hash": "b7eeb509f66914d5b3e448283ec0a2bf",
+    "semantic_hash": "b7eeb509f66914d5b3e448283ec0a2bf"
+  },
+  "clean_data/forums/Build_Theorycraft_-_Chainsaw_Chakram_-_very_fun.md": {
+    "mtime": 1795005486.7155492,
+    "seen": 1795027547.9967806,
+    "ast_hash": "95abc24d6caf53c5553198bce721464c",
+    "semantic_hash": "95abc24d6caf53c5553198bce721464c"
+  },
+  "clean_data/forums/Build_Warrior_-_Aegis_build_v2_gameplay_video_available.md": {
+    "mtime": 1795005486.7377064,
+    "seen": 1795027547.9967806,
+    "ast_hash": "5d54b95131f15fc5265118f64b13f682",
+    "semantic_hash": "5d54b95131f15fc5265118f64b13f682"
+  },
+  "clean_data/forums/Build_request_wiz.md": {
+    "mtime": 1795005486.69617,
+    "seen": 1795027547.9967806,
+    "ast_hash": "2c7972ab7d5bed91d23a7c654784de19",
+    "semantic_hash": "2c7972ab7d5bed91d23a7c654784de19"
+  },
+  "clean_data/forums/Build_suggestion.md": {
+    "mtime": 1795005486.7079332,
+    "seen": 1795027547.9967806,
+    "ast_hash": "5ca4aae589ee8bae2e245c9f43e5b525",
+    "semantic_hash": "5ca4aae589ee8bae2e245c9f43e5b525"
+  },
+  "clean_data/forums/Build_to_reach_your_dream_floor.md": {
+    "mtime": 1795005486.7190998,
+    "seen": 1795027547.9967806,
+    "ast_hash": "31914ca6216c30df9a9ee59e3cd953c7",
+    "semantic_hash": "31914ca6216c30df9a9ee59e3cd953c7"
+  },
+  "clean_data/forums/Build_wizard_cometmeteorskull_shield.md": {
+    "mtime": 1795005486.7718744,
+    "seen": 1795027547.9967806,
+    "ast_hash": "55dce1e88fd52c1caa69be9455acae1f",
+    "semantic_hash": "55dce1e88fd52c1caa69be9455acae1f"
+  },
+  "clean_data/forums/Build_wizard_or_not.md": {
+    "mtime": 1795005486.7809753,
+    "seen": 1795027547.9967806,
+    "ast_hash": "7825e63ab8872975dcbfc159bb0a47d1",
+    "semantic_hash": "7825e63ab8872975dcbfc159bb0a47d1"
+  },
+  "clean_data/forums/Calculating_Battle_Arena_Power.md": {
+    "mtime": 1795005486.843058,
+    "seen": 1795027547.9967806,
+    "ast_hash": "732bf4e7872f4d49113e6df370cde21c",
+    "semantic_hash": "732bf4e7872f4d49113e6df370cde21c"
+  },
+  "clean_data/forums/Campaign_LegendEte-Legend_Build.md": {
+    "mtime": 1795005486.8471067,
+    "seen": 1795027547.9967806,
+    "ast_hash": "3266ad7af97f3d387bdc664e2dc08c9e",
+    "semantic_hash": "3266ad7af97f3d387bdc664e2dc08c9e"
+  },
+  "clean_data/forums/Can_mana_shield_work_with_energy_or_fury.md": {
+    "mtime": 1795005486.8495276,
+    "seen": 1795027547.9967806,
+    "ast_hash": "6423209c9334a84fcfa9fc35c245c695",
+    "semantic_hash": "6423209c9334a84fcfa9fc35c245c695"
+  },
+  "clean_data/forums/Can_someone_help_beginner_tips.md": {
+    "mtime": 1795005486.8515587,
+    "seen": 1795027547.9967806,
+    "ast_hash": "0f7d564b83af69a13ab415d63965ac9c",
+    "semantic_hash": "0f7d564b83af69a13ab415d63965ac9c"
+  },
+  "clean_data/forums/Chakram_Master_Build_Starter.md": {
+    "mtime": 1795005486.856953,
+    "seen": 1795027547.9967806,
+    "ast_hash": "ef43acece17605115b9258b4be46ddb0",
+    "semantic_hash": "ef43acece17605115b9258b4be46ddb0"
+  },
+  "clean_data/forums/Chakram_Orb__Stealth_Build_Rogue.md": {
+    "mtime": 1795005486.861693,
+    "seen": 1795027547.9967806,
+    "ast_hash": "16d560232d9a5e1c6dae57629160eddc",
+    "semantic_hash": "16d560232d9a5e1c6dae57629160eddc"
+  },
+  "clean_data/forums/Chakram_Sonic_Boom_Build.md": {
+    "mtime": 1795005486.8646889,
+    "seen": 1795027547.9967806,
+    "ast_hash": "1d9c768173dd2cddbc11ce70f5515670",
+    "semantic_hash": "1d9c768173dd2cddbc11ce70f5515670"
+  },
+  "clean_data/forums/Character_Stat.md": {
+    "mtime": 1795005486.868744,
+    "seen": 1795027547.9967806,
+    "ast_hash": "04d79b21f1dfad3dfc1f77bd67810e13",
+    "semantic_hash": "04d79b21f1dfad3dfc1f77bd67810e13"
+  },
+  "clean_data/forums/Charged_Inferno_Patch_23_Wizard_Fire_and_shock_guide_PvE.md": {
+    "mtime": 1795005486.8976474,
+    "seen": 1795027547.9967806,
+    "ast_hash": "e506cd7299e1e84c24cf8cf164393c13",
+    "semantic_hash": "e506cd7299e1e84c24cf8cf164393c13"
+  },
+  "clean_data/forums/Charger_reap_WARr_Arena_div_3.md": {
+    "mtime": 1795005486.9003007,
+    "seen": 1795027547.9967806,
+    "ast_hash": "2cff3d3a60d9b056adc26c02a1389645",
+    "semantic_hash": "2cff3d3a60d9b056adc26c02a1389645"
+  },
+  "clean_data/forums/Complete_List_of_Affixes_2103.md": {
+    "mtime": 1795005486.9043024,
+    "seen": 1795027547.9967806,
+    "ast_hash": "f85e97bf2044504a778d21db52768b11",
+    "semantic_hash": "f85e97bf2044504a778d21db52768b11"
+  },
+  "clean_data/forums/Convert_Item_To_Crystal_Guide.md": {
+    "mtime": 1795005486.9068294,
+    "seen": 1795027547.9967806,
+    "ast_hash": "f0ee9f7b2fdf8d5b037e0304c257ef01",
+    "semantic_hash": "f0ee9f7b2fdf8d5b037e0304c257ef01"
+  },
+  "clean_data/forums/Cosmic_Wizard_Build_1044.md": {
+    "mtime": 1795005486.9124093,
+    "seen": 1795027547.9967806,
+    "ast_hash": "ab9107ded9ff8a6563d81c3c2005060d",
+    "semantic_hash": "ab9107ded9ff8a6563d81c3c2005060d"
+  },
+  "clean_data/forums/Crono_Gift__PvE_Build_Hachimon_-Warrior-.md": {
+    "mtime": 1795005486.9231918,
+    "seen": 1795027547.9967806,
+    "ast_hash": "8eba30a2d6c6a22b48b4722a45c3a782",
+    "semantic_hash": "8eba30a2d6c6a22b48b4722a45c3a782"
+  },
+  "clean_data/forums/Crush__Necrotic_Talents.md": {
+    "mtime": 1795005486.9262023,
+    "seen": 1795027547.9967806,
+    "ast_hash": "2a167f9341ecb5c0b0676b014aa0c792",
+    "semantic_hash": "2a167f9341ecb5c0b0676b014aa0c792"
+  },
+  "clean_data/forums/Crushing_Flames_Literally.md": {
+    "mtime": 1795005486.9314756,
+    "seen": 1795027547.9967806,
+    "ast_hash": "54f73cd0b05d25bbc70339367c4cb26c",
+    "semantic_hash": "54f73cd0b05d25bbc70339367c4cb26c"
+  },
+  "clean_data/forums/Crushing_flames_newbie_question.md": {
+    "mtime": 1795005486.9344735,
+    "seen": 1795027547.9967806,
+    "ast_hash": "ecf6a008b06423cfc96eae6173a8e294",
+    "semantic_hash": "ecf6a008b06423cfc96eae6173a8e294"
+  },
+  "clean_data/forums/Crystal_Crafting_Restrictions.md": {
+    "mtime": 1795005486.9418397,
+    "seen": 1795027547.9967806,
+    "ast_hash": "c1650eb6f67db1b523352a1a04cc8133",
+    "semantic_hash": "c1650eb6f67db1b523352a1a04cc8133"
+  },
+  "clean_data/forums/Crystal_guide_for_newbie.md": {
+    "mtime": 1795005486.9476945,
+    "seen": 1795027547.9967806,
+    "ast_hash": "f0479992a81e2e2c93076bb9cdd4dabd",
+    "semantic_hash": "f0479992a81e2e2c93076bb9cdd4dabd"
+  },
+  "clean_data/forums/DQ_20_Blightbog_Saboteur_Bow_Floor_1394_Mythic_3.md": {
+    "mtime": 1795005487.0655842,
+    "seen": 1795027547.9967806,
+    "ast_hash": "a3c632989aadcb3bbac70f2c9cae45c2",
+    "semantic_hash": "a3c632989aadcb3bbac70f2c9cae45c2"
+  },
+  "clean_data/forums/DQ_21_Gyroscopic_Slug_21_-_Whirlwind_Farm_Warrior.md": {
+    "mtime": 1795005487.0766602,
+    "seen": 1795027547.9967806,
+    "ast_hash": "cf135391c73a3cd3405748c95fdcc9f2",
+    "semantic_hash": "cf135391c73a3cd3405748c95fdcc9f2"
+  },
+  "clean_data/forums/DQ_21_MAYHEM_PROJECT_-_Rogue_Build_PvE_235_QUADRILLION_DMG.md": {
+    "mtime": 1795005487.0828686,
+    "seen": 1795027547.9967806,
+    "ast_hash": "45b0ca8c7ff5e61d8bfae334062c26d9",
+    "semantic_hash": "45b0ca8c7ff5e61d8bfae334062c26d9"
+  },
+  "clean_data/forums/DQ_Builds_Compendium_21.md": {
+    "mtime": 1795005487.0877442,
+    "seen": 1795027547.9967806,
+    "ast_hash": "8be34bc2e541036ec92535af796fe7d1",
+    "semantic_hash": "8be34bc2e541036ec92535af796fe7d1"
+  },
+  "clean_data/forums/Dama_Dama_No_Mi__Wizard__PvE_Build_23_Patch.md": {
+    "mtime": 1795005486.957234,
+    "seen": 1795027547.9967806,
+    "ast_hash": "42afd1a063ea52d793e448704ea51863",
+    "semantic_hash": "42afd1a063ea52d793e448704ea51863"
+  },
+  "clean_data/forums/Defiant.md": {
+    "mtime": 1795005486.960274,
+    "seen": 1795027547.9967806,
+    "ast_hash": "408e67dd5c10564aec3f652dec1c2bb1",
+    "semantic_hash": "408e67dd5c10564aec3f652dec1c2bb1"
+  },
+  "clean_data/forums/Defiant__Masochism__Blood_Magic_Build_All_Classes.md": {
+    "mtime": 1795005486.9626913,
+    "seen": 1795027547.9967806,
+    "ast_hash": "71c7dc50062a7d506b3ec1192cefbb61",
+    "semantic_hash": "71c7dc50062a7d506b3ec1192cefbb61"
+  },
+  "clean_data/forums/Dickwads_apocalypse_builds.md": {
+    "mtime": 1795005486.970077,
+    "seen": 1795027547.9967806,
+    "ast_hash": "c3aab7bd65a128d176d80cfa4a796e78",
+    "semantic_hash": "c3aab7bd65a128d176d80cfa4a796e78"
+  },
+  "clean_data/forums/Dickwads_epic_farming_videos_looking_for_Merlins_Imp_pet.md": {
+    "mtime": 1795005486.9730804,
+    "seen": 1795027547.9967806,
+    "ast_hash": "2b0ea0d9791da8996ae50f89cd3301b6",
+    "semantic_hash": "2b0ea0d9791da8996ae50f89cd3301b6"
+  },
+  "clean_data/forums/Dickwads_guide_to_block_and_dodge_in_arena.md": {
+    "mtime": 1795005486.9831982,
+    "seen": 1795027547.9967806,
+    "ast_hash": "8c1ccf54558c3fd4b294675c36849b3b",
+    "semantic_hash": "8c1ccf54558c3fd4b294675c36849b3b"
+  },
+  "clean_data/forums/Dickwads_jaspering_encyclopedia.md": {
+    "mtime": 1795005486.9852512,
+    "seen": 1795027547.9967806,
+    "ast_hash": "454ab632fd911fc43820fb61973d6e24",
+    "semantic_hash": "454ab632fd911fc43820fb61973d6e24"
+  },
+  "clean_data/forums/Dickwads_pvp_Hour_Of_The_Apocalypse__hybrid_build.md": {
+    "mtime": 1795005486.9909067,
+    "seen": 1795027547.9967806,
+    "ast_hash": "191a27eca5f1d83ff986a6525808ec8a",
+    "semantic_hash": "191a27eca5f1d83ff986a6525808ec8a"
+  },
+  "clean_data/forums/Dickwads_simple_guides_to_using_apocalypse_in_pvp.md": {
+    "mtime": 1795005486.9927387,
+    "seen": 1795027547.9967806,
+    "ast_hash": "187986e03c26e880cc6e23f31d9476e8",
+    "semantic_hash": "187986e03c26e880cc6e23f31d9476e8"
+  },
+  "clean_data/forums/Dickwads_simple_rule_for_finding_a_specific_item.md": {
+    "mtime": 1795005486.9970417,
+    "seen": 1795027547.9967806,
+    "ast_hash": "f75a207e3bae659c8e2c34a90dabb0f8",
+    "semantic_hash": "f75a207e3bae659c8e2c34a90dabb0f8"
+  },
+  "clean_data/forums/Dictionary.md": {
+    "mtime": 1795005487.0194411,
+    "seen": 1795027547.9967806,
+    "ast_hash": "bce7a9c8643fc8c612a294ef73ca8caa",
+    "semantic_hash": "bce7a9c8643fc8c612a294ef73ca8caa"
+  },
+  "clean_data/forums/Dictionary__affix_Descriptions.md": {
+    "mtime": 1795005487.0325606,
+    "seen": 1795027547.9967806,
+    "ast_hash": "001221710d73b61a42767cce6bf618e8",
+    "semantic_hash": "001221710d73b61a42767cce6bf618e8"
+  },
+  "clean_data/forums/Discordance_Mythic_effects.md": {
+    "mtime": 1795005487.0386791,
+    "seen": 1795027547.9967806,
+    "ast_hash": "327f5189e7ed7a462f44b907f069ccf4",
+    "semantic_hash": "327f5189e7ed7a462f44b907f069ccf4"
+  },
+  "clean_data/forums/Do_Elemental_Crit_deal_Crit_DMG.md": {
+    "mtime": 1795005487.0415924,
+    "seen": 1795027547.9967806,
+    "ast_hash": "45a9bcaa0b11244d655516911ea24070",
+    "semantic_hash": "45a9bcaa0b11244d655516911ea24070"
+  },
+  "clean_data/forums/Dq_calculator.md": {
+    "mtime": 1795005487.0913143,
+    "seen": 1795027547.9967806,
+    "ast_hash": "381ca0a2fbb711ea6a382cbf6bfbd341",
+    "semantic_hash": "381ca0a2fbb711ea6a382cbf6bfbd341"
+  },
+  "clean_data/forums/Dungeon_Delving_Taking_The_Next_Step.md": {
+    "mtime": 1795005487.093856,
+    "seen": 1795027547.9967806,
+    "ast_hash": "6b0acc15f801ec6001bbde652b040d87",
+    "semantic_hash": "6b0acc15f801ec6001bbde652b040d87"
+  },
+  "clean_data/forums/Duo_builds_-_Suck_and_Explode.md": {
+    "mtime": 1795005487.0999362,
+    "seen": 1795027547.9967806,
+    "ast_hash": "fad489ad26999980c9d017b7957b70a2",
+    "semantic_hash": "fad489ad26999980c9d017b7957b70a2"
+  },
+  "clean_data/forums/Dust_currency.md": {
+    "mtime": 1795005487.1019492,
+    "seen": 1795027547.9967806,
+    "ast_hash": "fea96aa387a2d6b4759d540563d0b954",
+    "semantic_hash": "fea96aa387a2d6b4759d540563d0b954"
+  },
+  "clean_data/forums/ELEMENTAL_DAMAGE_Question.md": {
+    "mtime": 1795005487.145956,
+    "seen": 1795027547.9967806,
+    "ast_hash": "2c62f0200bd43ca8b5665d84b8b0682b",
+    "semantic_hash": "2c62f0200bd43ca8b5665d84b8b0682b"
+  },
+  "clean_data/forums/Easier_method_for_Perfect-Re-rolling.md": {
+    "mtime": 1795005487.109517,
+    "seen": 1795027547.9967806,
+    "ast_hash": "31f75740e061269e3ecd92f42c3ebd18",
+    "semantic_hash": "31f75740e061269e3ecd92f42c3ebd18"
+  },
+  "clean_data/forums/Easy_crafting_for_Beginners_Guide_new_method.md": {
+    "mtime": 1795005487.1184895,
+    "seen": 1795027547.9967806,
+    "ast_hash": "6f225f3f34af40f2611af192de849bc9",
+    "semantic_hash": "6f225f3f34af40f2611af192de849bc9"
+  },
+  "clean_data/forums/Effings_Greased_Up_Deaf_Guy_Warrior_Build-now_with_vids.md": {
+    "mtime": 1795005487.1411247,
+    "seen": 1795027547.9967806,
+    "ast_hash": "55c00c8b976438a75391146cd4576611",
+    "semantic_hash": "55c00c8b976438a75391146cd4576611"
+  },
+  "clean_data/forums/Emulators.md": {
+    "mtime": 1795005487.1489995,
+    "seen": 1795027547.9967806,
+    "ast_hash": "1164c5ad4b8458e4fde4c9298ec218f6",
+    "semantic_hash": "1164c5ad4b8458e4fde4c9298ec218f6"
+  },
+  "clean_data/forums/Enemies.md": {
+    "mtime": 1795005487.1532269,
+    "seen": 1795027547.9967806,
+    "ast_hash": "d76819f87ac4e2f16f207e2c4a657025",
+    "semantic_hash": "d76819f87ac4e2f16f207e2c4a657025"
+  },
+  "clean_data/forums/Enslavers_on_400.md": {
+    "mtime": 1795005487.1557505,
+    "seen": 1795027547.9967806,
+    "ast_hash": "6f3294f32d6fb9613f5b2b209047d313",
+    "semantic_hash": "6f3294f32d6fb9613f5b2b209047d313"
+  },
+  "clean_data/forums/Epiphany__Rage.md": {
+    "mtime": 1795005487.1603043,
+    "seen": 1795027547.9967806,
+    "ast_hash": "2847033f57dda36ef81ea09019cf65f6",
+    "semantic_hash": "2847033f57dda36ef81ea09019cf65f6"
+  },
+  "clean_data/forums/Equality_for_Beginners.md": {
+    "mtime": 1795005487.1643186,
+    "seen": 1795027547.9967806,
+    "ast_hash": "ebfe05f6b85a4a1417305e4db573ef4f",
+    "semantic_hash": "ebfe05f6b85a4a1417305e4db573ef4f"
+  },
+  "clean_data/forums/Eternal_Map_and_Eternal_Pet_guide_-_2018.md": {
+    "mtime": 1795005487.171912,
+    "seen": 1795027547.9967806,
+    "ast_hash": "4b43f3fbd7ffde76eb56410845e4b2d4",
+    "semantic_hash": "4b43f3fbd7ffde76eb56410845e4b2d4"
+  },
+  "clean_data/forums/Eternal_Pet.md": {
+    "mtime": 1795005487.173949,
+    "seen": 1795027547.9967806,
+    "ast_hash": "4d7a102ed4406b540ad65df7c6d183fe",
+    "semantic_hash": "4d7a102ed4406b540ad65df7c6d183fe"
+  },
+  "clean_data/forums/Eternal_chakram.md": {
+    "mtime": 1795005487.1678874,
+    "seen": 1795027547.9967806,
+    "ast_hash": "102d9265010fc152e0d92dfaa773d3fd",
+    "semantic_hash": "102d9265010fc152e0d92dfaa773d3fd"
+  },
+  "clean_data/forums/Every_MH__OH_Weap_-_Quick_Reference_Guide.md": {
+    "mtime": 1795005487.1776433,
+    "seen": 1795027547.9967806,
+    "ast_hash": "c3bfd33ae6badb9bf24b081110efb052",
+    "semantic_hash": "c3bfd33ae6badb9bf24b081110efb052"
+  },
+  "clean_data/forums/Explosive_Pellets_Rogue_Farming_Build.md": {
+    "mtime": 1795005487.184072,
+    "seen": 1795027547.9967806,
+    "ast_hash": "e4788c9a3d92134c3566878e1722aa62",
+    "semantic_hash": "e4788c9a3d92134c3566878e1722aa62"
+  },
+  "clean_data/forums/Ez_hikingfarming_on_high_floor_without_problem.md": {
+    "mtime": 1795005487.1870704,
+    "seen": 1795027547.9967806,
+    "ast_hash": "c88b1bd20842676a4231abda3e07c161",
+    "semantic_hash": "c88b1bd20842676a4231abda3e07c161"
+  },
+  "clean_data/forums/FSQ_Frequently_Spammed_Questions_v2007.md": {
+    "mtime": 1795005487.297933,
+    "seen": 1795027547.9967806,
+    "ast_hash": "ba403e28535c4493d1d9f45354891905",
+    "semantic_hash": "ba403e28535c4493d1d9f45354891905"
+  },
+  "clean_data/forums/Faq.md": {
+    "mtime": 1795005487.1901894,
+    "seen": 1795027547.9967806,
+    "ast_hash": "6d189ffb8f250352f2c3129be4f9aecf",
+    "semantic_hash": "6d189ffb8f250352f2c3129be4f9aecf"
+  },
+  "clean_data/forums/Farming_20_-_Faster_Stronger_Harder_Better.md": {
+    "mtime": 1795005487.1976676,
+    "seen": 1795027547.9967806,
+    "ast_hash": "f0f9e0284704c8bbb73a199eae5ba81f",
+    "semantic_hash": "f0f9e0284704c8bbb73a199eae5ba81f"
+  },
+  "clean_data/forums/Farming_Build_All_Rounder.md": {
+    "mtime": 1795005487.2018402,
+    "seen": 1795027547.9967806,
+    "ast_hash": "f4455da4885ff8b60bee94f4bd1555c0",
+    "semantic_hash": "f4455da4885ff8b60bee94f4bd1555c0"
+  },
+  "clean_data/forums/Farming_Build_Warrior_Fortune_Bringer.md": {
+    "mtime": 1795005487.213384,
+    "seen": 1795027547.9967806,
+    "ast_hash": "b0215040108855b4d98588920365d607",
+    "semantic_hash": "b0215040108855b4d98588920365d607"
+  },
+  "clean_data/forums/Farming_LegendaryEternal_PETS.md": {
+    "mtime": 1795005487.2229085,
+    "seen": 1795027547.9967806,
+    "ast_hash": "8e0cf6a64aff42ab0331d1a08059891a",
+    "semantic_hash": "8e0cf6a64aff42ab0331d1a08059891a"
+  },
+  "clean_data/forums/Farming_for_money.md": {
+    "mtime": 1795005487.2191527,
+    "seen": 1795027547.9967806,
+    "ast_hash": "cb2a57923495dcd79987a12f5af19115",
+    "semantic_hash": "cb2a57923495dcd79987a12f5af19115"
+  },
+  "clean_data/forums/Farming_with_Enshrined__Epiphany.md": {
+    "mtime": 1795005487.2279782,
+    "seen": 1795027547.9967806,
+    "ast_hash": "78f0afbe743c76e97d32fac0754ec003",
+    "semantic_hash": "78f0afbe743c76e97d32fac0754ec003"
+  },
+  "clean_data/forums/Fast_Leveling_Build_-_Wizard_PVE.md": {
+    "mtime": 1795005487.231382,
+    "seen": 1795027547.9967806,
+    "ast_hash": "be6d6923f80d966ef824a89d72bade6d",
+    "semantic_hash": "be6d6923f80d966ef824a89d72bade6d"
+  },
+  "clean_data/forums/Feature-by-Design_Guide.md": {
+    "mtime": 1795005487.2353847,
+    "seen": 1795027547.9967806,
+    "ast_hash": "733656befc41121821a02a5789196ef0",
+    "semantic_hash": "733656befc41121821a02a5789196ef0"
+  },
+  "clean_data/forums/Five_Season_Twista__Wizard_Build_PVE_featuring_the_Hunger_Set.md": {
+    "mtime": 1795005487.2429345,
+    "seen": 1795027547.9967806,
+    "ast_hash": "81b08d1b6ab6ba29961ac9e827b2028e",
+    "semantic_hash": "81b08d1b6ab6ba29961ac9e827b2028e"
+  },
+  "clean_data/forums/Flintlock_Farm_build.md": {
+    "mtime": 1795005487.2476468,
+    "seen": 1795027547.9967806,
+    "ast_hash": "45e50fe6f57039e5230c3222c4cf46f6",
+    "semantic_hash": "45e50fe6f57039e5230c3222c4cf46f6"
+  },
+  "clean_data/forums/Floor_Difficulty.md": {
+    "mtime": 1795005487.250664,
+    "seen": 1795027547.9967806,
+    "ast_hash": "917db6a4893ca487978b696faa6e2438",
+    "semantic_hash": "917db6a4893ca487978b696faa6e2438"
+  },
+  "clean_data/forums/Floors.md": {
+    "mtime": 1795005487.2546642,
+    "seen": 1795027547.9967806,
+    "ast_hash": "ead45ba95298928dddd113ab8a5fdcea",
+    "semantic_hash": "ead45ba95298928dddd113ab8a5fdcea"
+  },
+  "clean_data/forums/For_those_who_had_experience_the_falling_meteors_every_floor__I_think_I_have_some_build_for_that_just_reply_me_for_those.md": {
+    "mtime": 1795005487.257691,
+    "seen": 1795027547.9967806,
+    "ast_hash": "5577cee5fdab798e76c658cf4710a09d",
+    "semantic_hash": "5577cee5fdab798e76c658cf4710a09d"
+  },
+  "clean_data/forums/FrozenFlower_Review_1v1_BattleArena.md": {
+    "mtime": 1795005487.2755146,
+    "seen": 1795027547.9967806,
+    "ast_hash": "053cf6155fb5b6900dc325d580117054",
+    "semantic_hash": "053cf6155fb5b6900dc325d580117054"
+  },
+  "clean_data/forums/Frozen_Build_All_Classes.md": {
+    "mtime": 1795005487.2613695,
+    "seen": 1795027547.9967806,
+    "ast_hash": "1e6239c5e42d86e0bc71f4a9d7a2531d",
+    "semantic_hash": "1e6239c5e42d86e0bc71f4a9d7a2531d"
+  },
+  "clean_data/forums/Frozen_Throne_Full_Ice_Mode_Wizard_Build_PvE.md": {
+    "mtime": 1795005487.2654772,
+    "seen": 1795027547.9967806,
+    "ast_hash": "8d73ee2390127c95178a89b940d5c43d",
+    "semantic_hash": "8d73ee2390127c95178a89b940d5c43d"
+  },
+  "clean_data/forums/Frozen_Twister_UPDATED_-_Eternal_Farming_build_for_Wizard.md": {
+    "mtime": 1795005487.272068,
+    "seen": 1795027547.9967806,
+    "ast_hash": "dfda5ef1c0aa7686e74b2fa28ef771a4",
+    "semantic_hash": "dfda5ef1c0aa7686e74b2fa28ef771a4"
+  },
+  "clean_data/forums/Fruit_LOOT_NINJA_PvE_Build_Reveal_Rogue.md": {
+    "mtime": 1795005487.2891214,
+    "seen": 1795027547.9967806,
+    "ast_hash": "c5082b7d779fb5d5ce11c6084b7bf1e4",
+    "semantic_hash": "c5082b7d779fb5d5ce11c6084b7bf1e4"
+  },
+  "clean_data/forums/Funny_dueling_wizard_accidental_creation.md": {
+    "mtime": 1795005487.301021,
+    "seen": 1795027547.9967806,
+    "ast_hash": "a915368fb3d974a75eab8c29eccdc512",
+    "semantic_hash": "a915368fb3d974a75eab8c29eccdc512"
+  },
+  "clean_data/forums/Fury_is_a_mess_Explained.md": {
+    "mtime": 1795005487.3069713,
+    "seen": 1795027547.9967806,
+    "ast_hash": "6977a939d000a79f94cd9d369abdbcf8",
+    "semantic_hash": "6977a939d000a79f94cd9d369abdbcf8"
+  },
+  "clean_data/forums/GUIDE_How_to_Use_Crystals_to_Craft_Perfect_Gear.md": {
+    "mtime": 1795005487.7321723,
+    "seen": 1795027547.9967806,
+    "ast_hash": "b9c4216ad39b719b724835df3d78c2da",
+    "semantic_hash": "b9c4216ad39b719b724835df3d78c2da"
+  },
+  "clean_data/forums/Gameplay_Video_Spectral_throw_Warrior.md": {
+    "mtime": 1795005487.322174,
+    "seen": 1795027547.9967806,
+    "ast_hash": "ebc17ef2bf21eaa4b0b12a45ac781697",
+    "semantic_hash": "ebc17ef2bf21eaa4b0b12a45ac781697"
+  },
+  "clean_data/forums/General_build_and_farm_Help.md": {
+    "mtime": 1795005487.324689,
+    "seen": 1795027547.9967806,
+    "ast_hash": "a7c6d022d3bd18b9e36b44e189c2fbd3",
+    "semantic_hash": "a7c6d022d3bd18b9e36b44e189c2fbd3"
+  },
+  "clean_data/forums/Get_perfect_roll.md": {
+    "mtime": 1795005487.3304439,
+    "seen": 1795027547.9967806,
+    "ast_hash": "4bd5724a2a213a27363d56fda2a59059",
+    "semantic_hash": "4bd5724a2a213a27363d56fda2a59059"
+  },
+  "clean_data/forums/Golem_and_Badwolfs_SEVEN_DEADLY_SINS_pvp_build_for_all_characters__our_build_created_as_new_players.md": {
+    "mtime": 1795005487.3678277,
+    "seen": 1795027547.9967806,
+    "ast_hash": "f5f52486f4d56762553a83310c52a0bf",
+    "semantic_hash": "f5f52486f4d56762553a83310c52a0bf"
+  },
+  "clean_data/forums/Golem_tries_to_Craft_Discordant_Comet.md": {
+    "mtime": 1795005487.372913,
+    "seen": 1795027547.9967806,
+    "ast_hash": "6eea34a841bdfa25f65ce077287bc745",
+    "semantic_hash": "6eea34a841bdfa25f65ce077287bc745"
+  },
+  "clean_data/forums/Golems_Beginners_Farm_Build_Advice.md": {
+    "mtime": 1795005487.3990552,
+    "seen": 1795027547.9967806,
+    "ast_hash": "bdf9fc2b1ddfd072ff17fffadd85242a",
+    "semantic_hash": "bdf9fc2b1ddfd072ff17fffadd85242a"
+  },
+  "clean_data/forums/Golems_Cheap_Hireling_Ascending_Gear.md": {
+    "mtime": 1795005487.4078095,
+    "seen": 1795027547.9967806,
+    "ast_hash": "6d0e57cb289d18d9ee56ad0f25807d8d",
+    "semantic_hash": "6d0e57cb289d18d9ee56ad0f25807d8d"
+  },
+  "clean_data/forums/Golems_Critical_Hit_Basics.md": {
+    "mtime": 1795005487.4156384,
+    "seen": 1795027547.9967806,
+    "ast_hash": "084ad09d14c3120530147afd32173235",
+    "semantic_hash": "084ad09d14c3120530147afd32173235"
+  },
+  "clean_data/forums/Golems_Crushing_Blow__Crushing_Flames.md": {
+    "mtime": 1795005487.4200866,
+    "seen": 1795027547.9967806,
+    "ast_hash": "8524aeb2441c7f9ed8ae0279bbf9d1d2",
+    "semantic_hash": "8524aeb2441c7f9ed8ae0279bbf9d1d2"
+  },
+  "clean_data/forums/Golems_Gauntlet_Of_Disintegration.md": {
+    "mtime": 1795005487.430851,
+    "seen": 1795027547.9967806,
+    "ast_hash": "6b26470b38697b85dbc8fc633a826d81",
+    "semantic_hash": "6b26470b38697b85dbc8fc633a826d81"
+  },
+  "clean_data/forums/Golems_Theoretical_Reflect_Damage_Build.md": {
+    "mtime": 1795005487.43789,
+    "seen": 1795027547.9967806,
+    "ast_hash": "46f08335125117c0dc356216aec2c350",
+    "semantic_hash": "46f08335125117c0dc356216aec2c350"
+  },
+  "clean_data/forums/Golems_Weaken_Tests_And_What_I_Discovered.md": {
+    "mtime": 1795005487.4469807,
+    "seen": 1795027547.9967806,
+    "ast_hash": "5b8446c963194b6bf3f09a1550f3fd00",
+    "semantic_hash": "5b8446c963194b6bf3f09a1550f3fd00"
+  },
+  "clean_data/forums/Golems_Which_Is_Better_ED_or_ED.md": {
+    "mtime": 1795005487.4530299,
+    "seen": 1795027547.9967806,
+    "ast_hash": "f34ea3e72e351ea2eb683ee72cba80a1",
+    "semantic_hash": "f34ea3e72e351ea2eb683ee72cba80a1"
+  },
+  "clean_data/forums/Golems_Which_Is_Better_WD_or_WD.md": {
+    "mtime": 1795005487.465641,
+    "seen": 1795027547.9967806,
+    "ast_hash": "e2cfc0ee36c8777fa81f8927b5ea10bc",
+    "semantic_hash": "e2cfc0ee36c8777fa81f8927b5ea10bc"
+  },
+  "clean_data/forums/Got_a_new_build_idea_at_last_The_Zombie_build.md": {
+    "mtime": 1795005487.4779637,
+    "seen": 1795027547.9967806,
+    "ast_hash": "b010b191a1c7865a2b6184fd0c327eb8",
+    "semantic_hash": "b010b191a1c7865a2b6184fd0c327eb8"
+  },
+  "clean_data/forums/GreenGarden_inspired_Warrior.md": {
+    "mtime": 1795005487.5051758,
+    "seen": 1795027547.9967806,
+    "ast_hash": "4ef654c6a9039af13d86d0cf816defab",
+    "semantic_hash": "4ef654c6a9039af13d86d0cf816defab"
+  },
+  "clean_data/forums/Green_Garden_Build_revealed.md": {
+    "mtime": 1795005487.497944,
+    "seen": 1795027547.9967806,
+    "ast_hash": "8d3f109ac938b2b4d5338051cb6c6f10",
+    "semantic_hash": "8d3f109ac938b2b4d5338051cb6c6f10"
+  },
+  "clean_data/forums/Griffin_the_Greens_all_eternal_item_build_Eternal_Sorcerer_Build_PvE_Wizard.md": {
+    "mtime": 1795005487.5188277,
+    "seen": 1795027547.9967806,
+    "ast_hash": "bbb0ecd257fd8724b9b6a396fbafff79",
+    "semantic_hash": "bbb0ecd257fd8724b9b6a396fbafff79"
+  },
+  "clean_data/forums/Griffins_Smithery_Armour.md": {
+    "mtime": 1795005487.530944,
+    "seen": 1795027547.9967806,
+    "ast_hash": "0a092e55c4c1c311645713eec2cf59c9",
+    "semantic_hash": "0a092e55c4c1c311645713eec2cf59c9"
+  },
+  "clean_data/forums/Griffins_Smithery_Crystals.md": {
+    "mtime": 1795005487.5399778,
+    "seen": 1795027547.9967806,
+    "ast_hash": "2821b548bab6b0a01318b637cd45bea2",
+    "semantic_hash": "2821b548bab6b0a01318b637cd45bea2"
+  },
+  "clean_data/forums/Griffins_Smithery_Heroic_Skills.md": {
+    "mtime": 1795005487.5519488,
+    "seen": 1795027547.9967806,
+    "ast_hash": "0fb4a1d783e489ce410a2f1d2e2a041b",
+    "semantic_hash": "0fb4a1d783e489ce410a2f1d2e2a041b"
+  },
+  "clean_data/forums/Griffins_Smithery_Masterpost.md": {
+    "mtime": 1795005487.558068,
+    "seen": 1795027547.9967806,
+    "ast_hash": "b21df1b077332b7ae57367fa849cb096",
+    "semantic_hash": "b21df1b077332b7ae57367fa849cb096"
+  },
+  "clean_data/forums/Griffins_Smithery_Mythics.md": {
+    "mtime": 1795005487.5741093,
+    "seen": 1795027547.9967806,
+    "ast_hash": "f22b0c91250224fc803fed51c0b44771",
+    "semantic_hash": "f22b0c91250224fc803fed51c0b44771"
+  },
+  "clean_data/forums/Griffins_Smithery_Mythstones.md": {
+    "mtime": 1795005487.592718,
+    "seen": 1795027547.9967806,
+    "ast_hash": "6e47f6806044e73cc551cd0700441b23",
+    "semantic_hash": "6e47f6806044e73cc551cd0700441b23"
+  },
+  "clean_data/forums/Griffins_Smithery_Weapons.md": {
+    "mtime": 1795005487.605803,
+    "seen": 1795027547.9967806,
+    "ast_hash": "a0c825854d1cc21f3d9ae7245b475a09",
+    "semantic_hash": "a0c825854d1cc21f3d9ae7245b475a09"
+  },
+  "clean_data/forums/Guide_Aegiss_build.md": {
+    "mtime": 1795005487.6336608,
+    "seen": 1795027547.9967806,
+    "ast_hash": "6037317ef9f779a7b2f884ef4f034d4f",
+    "semantic_hash": "6037317ef9f779a7b2f884ef4f034d4f"
+  },
+  "clean_data/forums/Guide_For_Rogue_Please.md": {
+    "mtime": 1795005487.7122645,
+    "seen": 1795027547.9967806,
+    "ast_hash": "9d0c667b2aa2ee42fc9250822472fb98",
+    "semantic_hash": "9d0c667b2aa2ee42fc9250822472fb98"
+  },
+  "clean_data/forums/Guide_for_many_things_Includes_3MDPS_WIZ__50M_WAR.md": {
+    "mtime": 1795005487.6909313,
+    "seen": 1795027547.9967806,
+    "ast_hash": "4330938a4bb24e1c905dc7dd415c2a5e",
+    "semantic_hash": "4330938a4bb24e1c905dc7dd415c2a5e"
+  },
+  "clean_data/forums/HELP_Wizard_Mana_Shield.md": {
+    "mtime": 1795005487.8027601,
+    "seen": 1795027547.9967806,
+    "ast_hash": "bf520b42cdd3a809a8d6050bb872864a",
+    "semantic_hash": "bf520b42cdd3a809a8d6050bb872864a"
+  },
+  "clean_data/forums/HHLGFID_Build__Warrior_Hire_Only.md": {
+    "mtime": 1795005487.8057582,
+    "seen": 1795027547.9967806,
+    "ast_hash": "40df13a01f12e547d8208053a1158871",
+    "semantic_hash": "40df13a01f12e547d8208053a1158871"
+  },
+  "clean_data/forums/Halloween_Again_Tricking_or_Treating_the_Monsters.md": {
+    "mtime": 1795005487.7387555,
+    "seen": 1795027547.9967806,
+    "ast_hash": "1d41fb6edf6f1cbcc4dcbf0bf88115ee",
+    "semantic_hash": "1d41fb6edf6f1cbcc4dcbf0bf88115ee"
+  },
+  "clean_data/forums/Have_I_missed_something.md": {
+    "mtime": 1795005487.7432547,
+    "seen": 1795027547.9967806,
+    "ast_hash": "dad602c26e950a79cfd9c6d3b8d9be75",
+    "semantic_hash": "dad602c26e950a79cfd9c6d3b8d9be75"
+  },
+  "clean_data/forums/Have_some_QUESTIONS.md": {
+    "mtime": 1795005487.747813,
+    "seen": 1795027547.9967806,
+    "ast_hash": "918a124921a131bc8cdcb4ff479b62f7",
+    "semantic_hash": "918a124921a131bc8cdcb4ff479b62f7"
+  },
+  "clean_data/forums/HawkEye_try_to_analys_pull_damage_stormy_type_like_Sieghart.md": {
+    "mtime": 1795005487.752844,
+    "seen": 1795027547.9967806,
+    "ast_hash": "8a945d67806d66a1a49c303c00531d1f",
+    "semantic_hash": "8a945d67806d66a1a49c303c00531d1f"
+  },
+  "clean_data/forums/Hellfire_Build_Crushing_Flames.md": {
+    "mtime": 1795005487.7553673,
+    "seen": 1795027547.9967806,
+    "ast_hash": "105913064c8e57ff907fcab2115e50bf",
+    "semantic_hash": "105913064c8e57ff907fcab2115e50bf"
+  },
+  "clean_data/forums/Hello_to_my_not_so_awesome_wizard_PvE_build.md": {
+    "mtime": 1795005487.7595494,
+    "seen": 1795027547.9967806,
+    "ast_hash": "89a4cbcbec2ad6409e278108352599f8",
+    "semantic_hash": "89a4cbcbec2ad6409e278108352599f8"
+  },
+  "clean_data/forums/Help_17513.md": {
+    "mtime": 1795005487.7632265,
+    "seen": 1795027547.9967806,
+    "ast_hash": "f0e4042a98731c24e393ad1459330374",
+    "semantic_hash": "f0e4042a98731c24e393ad1459330374"
+  },
+  "clean_data/forums/Help_2395.md": {
+    "mtime": 1795005487.7662318,
+    "seen": 1795027547.9967806,
+    "ast_hash": "0250325e86d096f3182b95d30ff2f4aa",
+    "semantic_hash": "0250325e86d096f3182b95d30ff2f4aa"
+  },
+  "clean_data/forums/Help_a_casual_gamer.md": {
+    "mtime": 1795005487.7698178,
+    "seen": 1795027547.9967806,
+    "ast_hash": "13109e53ea322c3d20ef52b7c5b523bf",
+    "semantic_hash": "13109e53ea322c3d20ef52b7c5b523bf"
+  },
+  "clean_data/forums/Help_for_wizard_build.md": {
+    "mtime": 1795005487.7741315,
+    "seen": 1795027547.9967806,
+    "ast_hash": "5d94af894e0c53c0635cf0aa50912258",
+    "semantic_hash": "5d94af894e0c53c0635cf0aa50912258"
+  },
+  "clean_data/forums/Help_me.md": {
+    "mtime": 1795005487.7777207,
+    "seen": 1795027547.9967806,
+    "ast_hash": "fa8174baf206cfe53349868fb52bfd27",
+    "semantic_hash": "fa8174baf206cfe53349868fb52bfd27"
+  },
+  "clean_data/forums/Help_me_Im_new.md": {
+    "mtime": 1795005487.7837625,
+    "seen": 1795027547.9967806,
+    "ast_hash": "3345e0406ce3ff28c590a5492cc1d3a3",
+    "semantic_hash": "3345e0406ce3ff28c590a5492cc1d3a3"
+  },
+  "clean_data/forums/Help_me_building_my_mutiny_pistol.md": {
+    "mtime": 1795005487.7807608,
+    "seen": 1795027547.9967806,
+    "ast_hash": "b76bf6f73c1f63a530286b7497020a86",
+    "semantic_hash": "b76bf6f73c1f63a530286b7497020a86"
+  },
+  "clean_data/forums/Help_me_to_build_rogue_with_ricochet.md": {
+    "mtime": 1795005487.7877932,
+    "seen": 1795027547.9967806,
+    "ast_hash": "ceae4b255743856ada3c74822c65b268",
+    "semantic_hash": "ceae4b255743856ada3c74822c65b268"
+  },
+  "clean_data/forums/Help_with_electrocution.md": {
+    "mtime": 1795005487.7898533,
+    "seen": 1795027547.9967806,
+    "ast_hash": "d98bd2c8ed3ae2b945c96a4fb95d31de",
+    "semantic_hash": "d98bd2c8ed3ae2b945c96a4fb95d31de"
+  },
+  "clean_data/forums/Hi_this_is_my_first_topic.md": {
+    "mtime": 1795005487.8116498,
+    "seen": 1795027547.9967806,
+    "ast_hash": "a91bde44b28ce237162b453a770f9d13",
+    "semantic_hash": "a91bde44b28ce237162b453a770f9d13"
+  },
+  "clean_data/forums/High_Breed_Dagger_Rouge.md": {
+    "mtime": 1795005487.8178406,
+    "seen": 1795027547.9967806,
+    "ast_hash": "b53dd7432ef12ec9f42c3191b52495cd",
+    "semantic_hash": "b53dd7432ef12ec9f42c3191b52495cd"
+  },
+  "clean_data/forums/Highest_DPS.md": {
+    "mtime": 1795005487.8214014,
+    "seen": 1795027547.9967806,
+    "ast_hash": "9c3c07d2395c83c7e22fd5d6ba60ffd9",
+    "semantic_hash": "9c3c07d2395c83c7e22fd5d6ba60ffd9"
+  },
+  "clean_data/forums/Highish_Rogue_farming_build.md": {
+    "mtime": 1795005487.825313,
+    "seen": 1795027547.9967806,
+    "ast_hash": "31f3231fd7c433a98ea557d0e7abfbdf",
+    "semantic_hash": "31f3231fd7c433a98ea557d0e7abfbdf"
+  },
+  "clean_data/forums/Hireling.md": {
+    "mtime": 1795005487.829153,
+    "seen": 1795027547.9967806,
+    "ast_hash": "d5ee20148365cbe192b266f9bd32d3bf",
+    "semantic_hash": "d5ee20148365cbe192b266f9bd32d3bf"
+  },
+  "clean_data/forums/Hireling_DPS.md": {
+    "mtime": 1795005487.8320277,
+    "seen": 1795027547.9967806,
+    "ast_hash": "ccd74bc8c73dd433083012312e64054b",
+    "semantic_hash": "ccd74bc8c73dd433083012312e64054b"
+  },
+  "clean_data/forums/Hireling_question.md": {
+    "mtime": 1795005487.8344834,
+    "seen": 1795027547.9967806,
+    "ast_hash": "bb98ed36dece6ffc19b88a1632f82b74",
+    "semantic_hash": "bb98ed36dece6ffc19b88a1632f82b74"
+  },
+  "clean_data/forums/Hireling_question_14179.md": {
+    "mtime": 1795005487.8380015,
+    "seen": 1795027547.9967806,
+    "ast_hash": "edbf9b85a859d3ee111d7b5da7a06307",
+    "semantic_hash": "edbf9b85a859d3ee111d7b5da7a06307"
+  },
+  "clean_data/forums/How_To_Get_Ethernal_Back.md": {
+    "mtime": 1795005487.8659663,
+    "seen": 1795027547.9967806,
+    "ast_hash": "52cdf605f79e089dad54bfaff881cf5b",
+    "semantic_hash": "52cdf605f79e089dad54bfaff881cf5b"
+  },
+  "clean_data/forums/How_To_Use_Arcanist__Ascendent_Effectively.md": {
+    "mtime": 1795005487.9289167,
+    "seen": 1795027547.9967806,
+    "ast_hash": "7f0d46d003c01e665f63dfe9bf305ce3",
+    "semantic_hash": "7f0d46d003c01e665f63dfe9bf305ce3"
+  },
+  "clean_data/forums/How_do_i_ascend_exactly.md": {
+    "mtime": 1795005487.841243,
+    "seen": 1795027547.9967806,
+    "ast_hash": "e350c2db2a8a5317bedd1d9a341d835e",
+    "semantic_hash": "e350c2db2a8a5317bedd1d9a341d835e"
+  },
+  "clean_data/forums/How_many_floors_are_there_in_dungeon_quest_and_has_anyone_reached_the_limit_yet.md": {
+    "mtime": 1795005487.84578,
+    "seen": 1795027547.9967806,
+    "ast_hash": "a0bddf9f537748601a08d9845466ffb0",
+    "semantic_hash": "a0bddf9f537748601a08d9845466ffb0"
+  },
+  "clean_data/forums/How_storm_benefit_from_attack_speed.md": {
+    "mtime": 1795005487.8498173,
+    "seen": 1795027547.9967806,
+    "ast_hash": "87028bee1257ef2c5c58d1e033f9d6d2",
+    "semantic_hash": "87028bee1257ef2c5c58d1e033f9d6d2"
+  },
+  "clean_data/forums/How_to_customize_summons_attacks.md": {
+    "mtime": 1795005487.8548305,
+    "seen": 1795027547.9967806,
+    "ast_hash": "8ade94944eb512fc349f8016e2c051a8",
+    "semantic_hash": "8ade94944eb512fc349f8016e2c051a8"
+  },
+  "clean_data/forums/How_to_drop_Eternal_Legend_with_Obsidian_Affix.md": {
+    "mtime": 1795005487.8604002,
+    "seen": 1795027547.9967806,
+    "ast_hash": "2f16a271d84f77b7db9c42e084e24cd6",
+    "semantic_hash": "2f16a271d84f77b7db9c42e084e24cd6"
+  },
+  "clean_data/forums/How_to_get_a_defiant_flintlock.md": {
+    "mtime": 1795005487.863581,
+    "seen": 1795027547.9967806,
+    "ast_hash": "da3d6e6e053041cc35dbbac8eb4f5fdf",
+    "semantic_hash": "da3d6e6e053041cc35dbbac8eb4f5fdf"
+  },
+  "clean_data/forums/How_to_get_perfect_affixes.md": {
+    "mtime": 1795005487.8691518,
+    "seen": 1795027547.9967806,
+    "ast_hash": "f43945797a6280f7614076e7bba0999f",
+    "semantic_hash": "f43945797a6280f7614076e7bba0999f"
+  },
+  "clean_data/forums/How_to_level_trust_level_here_in_FORUM.md": {
+    "mtime": 1795005487.8721497,
+    "seen": 1795027547.9967806,
+    "ast_hash": "05fce1faf3f19a926b90698ef3db3804",
+    "semantic_hash": "05fce1faf3f19a926b90698ef3db3804"
+  },
+  "clean_data/forums/How_to_level_up_easiest_way_possible_guide.md": {
+    "mtime": 1795005487.884832,
+    "seen": 1795027547.9967806,
+    "ast_hash": "1cea2af0a5efd01f726738925ed783a6",
+    "semantic_hash": "1cea2af0a5efd01f726738925ed783a6"
+  },
+  "clean_data/forums/How_to_make_mythic_items.md": {
+    "mtime": 1795005487.887843,
+    "seen": 1795027547.9967806,
+    "ast_hash": "de3bef14411b9b35a9d70230fee9e051",
+    "semantic_hash": "de3bef14411b9b35a9d70230fee9e051"
+  },
+  "clean_data/forums/How_to_profit_from_low_level_eternals_guide.md": {
+    "mtime": 1795005487.8918593,
+    "seen": 1795027547.9967806,
+    "ast_hash": "c9da9152f468bee5e1b0f682a0f18ad5",
+    "semantic_hash": "c9da9152f468bee5e1b0f682a0f18ad5"
+  },
+  "clean_data/forums/How_to_progress_effectively_at_the_very_beginning_of_the_game_The_Duct_Tape_Build_Hybrid_PvEPvP.md": {
+    "mtime": 1795005487.9200974,
+    "seen": 1795027547.9967806,
+    "ast_hash": "7214d7cf8dbd53da0bf396d8971cbe53",
+    "semantic_hash": "7214d7cf8dbd53da0bf396d8971cbe53"
+  },
+  "clean_data/forums/How_to_reach_hero_skill_to_lvl_20-40.md": {
+    "mtime": 1795005487.9223008,
+    "seen": 1795027547.9967806,
+    "ast_hash": "83f9819946ad16d8d2002a62981552ed",
+    "semantic_hash": "83f9819946ad16d8d2002a62981552ed"
+  },
+  "clean_data/forums/ICe_TorrentTwister_Mage_lv_99_Gameplay.md": {
+    "mtime": 1795005487.9542,
+    "seen": 1795027547.9967806,
+    "ast_hash": "8a5f631f37b98f4f0c351c7e0572d4d2",
+    "semantic_hash": "8a5f631f37b98f4f0c351c7e0572d4d2"
+  },
+  "clean_data/forums/INFINITY_BUILD_REVEALED_Seths_Gift_for_everyone.md": {
+    "mtime": 1795005488.0106926,
+    "seen": 1795027547.9967806,
+    "ast_hash": "00f3028301429d225d214ca3607a9cf5",
+    "semantic_hash": "00f3028301429d225d214ca3607a9cf5"
+  },
+  "clean_data/forums/I_Want_some_newbie_tips.md": {
+    "mtime": 1795005487.9501262,
+    "seen": 1795027547.9967806,
+    "ast_hash": "00f67e175d3cb43f5c78f9748d24539d",
+    "semantic_hash": "00f67e175d3cb43f5c78f9748d24539d"
+  },
+  "clean_data/forums/I_badly_need_help.md": {
+    "mtime": 1795005487.9359133,
+    "seen": 1795027547.9967806,
+    "ast_hash": "8c975acf8f0e240fdeabd3b5173f0d96",
+    "semantic_hash": "8c975acf8f0e240fdeabd3b5173f0d96"
+  },
+  "clean_data/forums/I_dont_know_what_to_do_anymore_lmao.md": {
+    "mtime": 1795005487.940969,
+    "seen": 1795027547.9967806,
+    "ast_hash": "d2823eb2d73261e8bc6c39ed328f3743",
+    "semantic_hash": "d2823eb2d73261e8bc6c39ed328f3743"
+  },
+  "clean_data/forums/I_lose_my_pet.md": {
+    "mtime": 1795005487.9440837,
+    "seen": 1795027547.9967806,
+    "ast_hash": "95486bdc3720f430260afa8f5f96d038",
+    "semantic_hash": "95486bdc3720f430260afa8f5f96d038"
+  },
+  "clean_data/forums/I_need_help.md": {
+    "mtime": 1795005487.948098,
+    "seen": 1795027547.9967806,
+    "ast_hash": "a0cec27cca93dbc9ec9a0f4c39f0d5c2",
+    "semantic_hash": "a0cec27cca93dbc9ec9a0f4c39f0d5c2"
+  },
+  "clean_data/forums/IceBerg_build_bow_23_ver.md": {
+    "mtime": 1795005487.966266,
+    "seen": 1795027547.9967806,
+    "ast_hash": "967d88f049bf2163d7f0fd6383ce1d22",
+    "semantic_hash": "967d88f049bf2163d7f0fd6383ce1d22"
+  },
+  "clean_data/forums/Ignore_Resist_vs_Weaken__Effective_Guide_by_Mid_as_of_Patch_25.md": {
+    "mtime": 1795005487.9921074,
+    "seen": 1795027547.9967806,
+    "ast_hash": "e5c1818ed95e33649072830d54b2e94b",
+    "semantic_hash": "e5c1818ed95e33649072830d54b2e94b"
+  },
+  "clean_data/forums/Im_new_here.md": {
+    "mtime": 1795005487.9961722,
+    "seen": 1795027547.9967806,
+    "ast_hash": "7de4d2a0fdc67c3a1f855b4e834fc3e2",
+    "semantic_hash": "7de4d2a0fdc67c3a1f855b4e834fc3e2"
+  },
+  "clean_data/forums/In_game_purchasing_guide.md": {
+    "mtime": 1795005488.0024135,
+    "seen": 1795027547.9967806,
+    "ast_hash": "91c47e3974fef9be70a66b8b29f68b90",
+    "semantic_hash": "91c47e3974fef9be70a66b8b29f68b90"
+  },
+  "clean_data/forums/Insolence_skull_drop.md": {
+    "mtime": 1795005488.0142398,
+    "seen": 1795027547.9967806,
+    "ast_hash": "d239a2e222f29600ac3390bc808017d5",
+    "semantic_hash": "d239a2e222f29600ac3390bc808017d5"
+  },
+  "clean_data/forums/Item_drops.md": {
+    "mtime": 1795005488.0199187,
+    "seen": 1795027547.9967806,
+    "ast_hash": "b0f07a3271e0b4bace743d6a521dadd7",
+    "semantic_hash": "b0f07a3271e0b4bace743d6a521dadd7"
+  },
+  "clean_data/forums/JAVAMAN_Ice_SummonerREWORKED.md": {
+    "mtime": 1795005488.0404298,
+    "seen": 1795027547.9967806,
+    "ast_hash": "7fba0fd566b521cee47423c4473648d8",
+    "semantic_hash": "7fba0fd566b521cee47423c4473648d8"
+  },
+  "clean_data/forums/Jasper_and_weapons.md": {
+    "mtime": 1795005488.0239322,
+    "seen": 1795027547.9967806,
+    "ast_hash": "ab29ce63e61a0e63a40105c9ba87815f",
+    "semantic_hash": "ab29ce63e61a0e63a40105c9ba87815f"
+  },
+  "clean_data/forums/Javaman_Ice_summoner_235_UPDATED.md": {
+    "mtime": 1795005488.0357068,
+    "seen": 1795027547.9967806,
+    "ast_hash": "19ab538438dc256e2d4847a812fc6cb7",
+    "semantic_hash": "19ab538438dc256e2d4847a812fc6cb7"
+  },
+  "clean_data/forums/Jurrasicsharks_Rogue_Farming_Build_Guide.md": {
+    "mtime": 1795005488.044611,
+    "seen": 1795027547.9967806,
+    "ast_hash": "4c844f5a672e2072e067963f91a6a65c",
+    "semantic_hash": "4c844f5a672e2072e067963f91a6a65c"
+  },
+  "clean_data/forums/Just_reach_floor_1k_m3_this_is_my_gear.md": {
+    "mtime": 1795005488.052008,
+    "seen": 1795027547.9967806,
+    "ast_hash": "656339577f6205582973162c3a97fc02",
+    "semantic_hash": "656339577f6205582973162c3a97fc02"
+  },
+  "clean_data/forums/Knights_Fortune_Farm_Build_PvE_Patch_2x-31_Mythic_3_EP8_Gift_-_Infinite_Floor_Climber.md": {
+    "mtime": 1795005488.0736725,
+    "seen": 1795027547.9967806,
+    "ast_hash": "a227630eb8e285d3a39f6e117375812c",
+    "semantic_hash": "a227630eb8e285d3a39f6e117375812c"
+  },
+  "clean_data/forums/LK_Stradmore_Hunting_Epic_Mobs_trick.md": {
+    "mtime": 1795005488.1412761,
+    "seen": 1795027547.9967806,
+    "ast_hash": "84457b56bf872734d8c01086d55c1548",
+    "semantic_hash": "84457b56bf872734d8c01086d55c1548"
+  },
+  "clean_data/forums/Laser_Guideshot_Build_Rogue.md": {
+    "mtime": 1795005488.0761845,
+    "seen": 1795027547.9967806,
+    "ast_hash": "68531c4c8f38c7bb25fcac4956b10a9f",
+    "semantic_hash": "68531c4c8f38c7bb25fcac4956b10a9f"
+  },
+  "clean_data/forums/Lazy_build_on_rushing_floors.md": {
+    "mtime": 1795005488.082026,
+    "seen": 1795027547.9967806,
+    "ast_hash": "6614dbf3e207999b58fd821ddcb42388",
+    "semantic_hash": "6614dbf3e207999b58fd821ddcb42388"
+  },
+  "clean_data/forums/Lazy_old_wizzard_called_DziadekGrandfather.md": {
+    "mtime": 1795005488.104551,
+    "seen": 1795027547.9967806,
+    "ast_hash": "8f406a1f0f06aaf31be0c0fc9219d9c8",
+    "semantic_hash": "8f406a1f0f06aaf31be0c0fc9219d9c8"
+  },
+  "clean_data/forums/LegendEx.md": {
+    "mtime": 1795005488.11351,
+    "seen": 1795027547.9967806,
+    "ast_hash": "5e3e39adfbd4fe2bd3c3e85dd2b4590e",
+    "semantic_hash": "5e3e39adfbd4fe2bd3c3e85dd2b4590e"
+  },
+  "clean_data/forums/LegendEx_Spreadsheet_2103.md": {
+    "mtime": 1795005488.1280932,
+    "seen": 1795027547.9967806,
+    "ast_hash": "f20fb63556ab8c764b9235e587ffa18d",
+    "semantic_hash": "f20fb63556ab8c764b9235e587ffa18d"
+  },
+  "clean_data/forums/LegendEx_legends_for_easy_viewing.md": {
+    "mtime": 1795005488.1213138,
+    "seen": 1795027547.9967806,
+    "ast_hash": "fec7d30d6eda10ea633b10a82a392598",
+    "semantic_hash": "fec7d30d6eda10ea633b10a82a392598"
+  },
+  "clean_data/forums/LegendEx_on_Excel.md": {
+    "mtime": 1795005488.1239545,
+    "seen": 1795027547.9967806,
+    "ast_hash": "617f02a8f9d75d3ca4ea849fe8ecc31a",
+    "semantic_hash": "617f02a8f9d75d3ca4ea849fe8ecc31a"
+  },
+  "clean_data/forums/Legendary_Arson_Blade_solo_Hiking.md": {
+    "mtime": 1795005488.1087027,
+    "seen": 1795027547.9967806,
+    "ast_hash": "fb7d73f9addff0b64fed9ac183d45b02",
+    "semantic_hash": "fb7d73f9addff0b64fed9ac183d45b02"
+  },
+  "clean_data/forums/Let_it_doe_rogue_build.md": {
+    "mtime": 1795005488.1324284,
+    "seen": 1795027547.9967806,
+    "ast_hash": "5676bce16d4c2c26ffef0aa5e1366490",
+    "semantic_hash": "5676bce16d4c2c26ffef0aa5e1366490"
+  },
+  "clean_data/forums/List_of_Set_Bonuses_V30.md": {
+    "mtime": 1795005488.1379337,
+    "seen": 1795027547.9967806,
+    "ast_hash": "7e8c176be442fe3fa857fb3399482715",
+    "semantic_hash": "7e8c176be442fe3fa857fb3399482715"
+  },
+  "clean_data/forums/Loot_and_Wear_Flame_Reactor.md": {
+    "mtime": 1795005488.146859,
+    "seen": 1795027547.9967806,
+    "ast_hash": "1fd3027a5d585f46ecc7113eaa01bc83",
+    "semantic_hash": "1fd3027a5d585f46ecc7113eaa01bc83"
+  },
+  "clean_data/forums/Making_Your_Build_Eternal.md": {
+    "mtime": 1795005488.1530309,
+    "seen": 1795027547.9967806,
+    "ast_hash": "9acdb4c1cd6e927efddfbdbd3221c116",
+    "semantic_hash": "9acdb4c1cd6e927efddfbdbd3221c116"
+  },
+  "clean_data/forums/Mapas.md": {
+    "mtime": 1795005488.156028,
+    "seen": 1795027547.9967806,
+    "ast_hash": "ef1ba53e10b8ee77aa5fc89b07f2608d",
+    "semantic_hash": "ef1ba53e10b8ee77aa5fc89b07f2608d"
+  },
+  "clean_data/forums/Mechanics_behind_total_effective_luck_gold_and_item_drop.md": {
+    "mtime": 1795005488.1636338,
+    "seen": 1795027547.9967806,
+    "ast_hash": "3732aaf979d95eecfb40d0e6b97709e1",
+    "semantic_hash": "3732aaf979d95eecfb40d0e6b97709e1"
+  },
+  "clean_data/forums/Meteor_Build.md": {
+    "mtime": 1795005488.1656358,
+    "seen": 1795027547.9967806,
+    "ast_hash": "58f5bfb1547a9461a0f4b74596daf7d2",
+    "semantic_hash": "58f5bfb1547a9461a0f4b74596daf7d2"
+  },
+  "clean_data/forums/Meteor_wizardmy_own_updated_18.md": {
+    "mtime": 1795005488.1901255,
+    "seen": 1795027547.9967806,
+    "ast_hash": "01d62a3d70893aefdbcbc2b3ff7f168c",
+    "semantic_hash": "01d62a3d70893aefdbcbc2b3ff7f168c"
+  },
+  "clean_data/forums/Mids_-_Weaken_vs_Effective_vs_Ignore_Resist_-_Guide_30.md": {
+    "mtime": 1795005488.208701,
+    "seen": 1795027547.9967806,
+    "ast_hash": "fdbc47c0aa79b2e7f517c2fe0717b7fa",
+    "semantic_hash": "fdbc47c0aa79b2e7f517c2fe0717b7fa"
+  },
+  "clean_data/forums/Mids_Guide_on_Damage_Maximization_25.md": {
+    "mtime": 1795005488.2430842,
+    "seen": 1795027547.9967806,
+    "ast_hash": "844eee28f1cf50af5ccc8f4195021a44",
+    "semantic_hash": "844eee28f1cf50af5ccc8f4195021a44"
+  },
+  "clean_data/forums/MihawkXAswang_immortal_build.md": {
+    "mtime": 1795005488.2461433,
+    "seen": 1795027547.9967806,
+    "ast_hash": "bef19d36310ebd4c1ee2064c9fb8a30f",
+    "semantic_hash": "bef19d36310ebd4c1ee2064c9fb8a30f"
+  },
+  "clean_data/forums/Most_Efficient_Farming_Build_-_Orbs_and_Sticks_Build.md": {
+    "mtime": 1795005488.2712283,
+    "seen": 1795027547.9967806,
+    "ast_hash": "375935dc27679f85bafd35f34f946848",
+    "semantic_hash": "375935dc27679f85bafd35f34f946848"
+  },
+  "clean_data/forums/Most_Efficient_farm_build_Mythic_3_with_Hirlings_Comprehensive_Guide.md": {
+    "mtime": 1795005488.2670193,
+    "seen": 1795027547.9967806,
+    "ast_hash": "b4b7d4d6f2c42176474845a349f66296",
+    "semantic_hash": "b4b7d4d6f2c42176474845a349f66296"
+  },
+  "clean_data/forums/MrMaru-2nd_revised_Bow_Rogue-video_Floor_1173_EP8_46158B_Dmg.md": {
+    "mtime": 1795005488.299386,
+    "seen": 1795027547.9967806,
+    "ast_hash": "ba1e58ce47faa450e49e165b5d15859f",
+    "semantic_hash": "ba1e58ce47faa450e49e165b5d15859f"
+  },
+  "clean_data/forums/MrMaru_-_Guide_-_Rogue_Chakram_Revised_with_Gameplay_Video.md": {
+    "mtime": 1795005488.3337822,
+    "seen": 1795027547.9967806,
+    "ast_hash": "cc4b53567f9b40a8a979b3f821123964",
+    "semantic_hash": "cc4b53567f9b40a8a979b3f821123964"
+  },
+  "clean_data/forums/MrMaru_-_Rogue_and_Mage_Combo_Build_with_Gameplay_Video.md": {
+    "mtime": 1795005488.346488,
+    "seen": 1795027547.9967806,
+    "ast_hash": "33f72946f3136cb3254e1c6e0eea62e9",
+    "semantic_hash": "33f72946f3136cb3254e1c6e0eea62e9"
+  },
+  "clean_data/forums/MrMaru_-_Scattershot_Rogue_with_Gameplay_video.md": {
+    "mtime": 1795005488.351269,
+    "seen": 1795027547.9967806,
+    "ast_hash": "4865e7c0662ab55ff9795991647181b1",
+    "semantic_hash": "4865e7c0662ab55ff9795991647181b1"
+  },
+  "clean_data/forums/My_Build.md": {
+    "mtime": 1795005488.3556,
+    "seen": 1795027547.9967806,
+    "ast_hash": "cc02f6bedff57207b80bdf89c4dcb7f3",
+    "semantic_hash": "cc02f6bedff57207b80bdf89c4dcb7f3"
+  },
+  "clean_data/forums/My_Mage.md": {
+    "mtime": 1795005488.3704693,
+    "seen": 1795027547.9967806,
+    "ast_hash": "4794f095ede7c0f12a860e5d910ef889",
+    "semantic_hash": "4794f095ede7c0f12a860e5d910ef889"
+  },
+  "clean_data/forums/My_PVE_Build_Summary.md": {
+    "mtime": 1795005488.3833263,
+    "seen": 1795027547.9967806,
+    "ast_hash": "6a0be4c6c559f37f433c00af33c60c09",
+    "semantic_hash": "6a0be4c6c559f37f433c00af33c60c09"
+  },
+  "clean_data/forums/My_Reactor_Build_I_can_finish_Mythic3_5000_floor_easily.md": {
+    "mtime": 1795005488.3900938,
+    "seen": 1795027547.9967806,
+    "ast_hash": "ba311e18f061ec6722084c8101439e99",
+    "semantic_hash": "ba311e18f061ec6722084c8101439e99"
+  },
+  "clean_data/forums/My_Wizard_builds_need_help_choosing_gearsOrb_vs_Twister_vs_Summoner.md": {
+    "mtime": 1795005488.4031312,
+    "seen": 1795027547.9967806,
+    "ast_hash": "a92d113f087af4c66588b7f3ea81aa2e",
+    "semantic_hash": "a92d113f087af4c66588b7f3ea81aa2e"
+  },
+  "clean_data/forums/My_farming_build.md": {
+    "mtime": 1795005488.3623414,
+    "seen": 1795027547.9967806,
+    "ast_hash": "9aaa1c6413901587f058c1b2a3af9c22",
+    "semantic_hash": "9aaa1c6413901587f058c1b2a3af9c22"
+  },
+  "clean_data/forums/My_first_grinding_build__BOW.md": {
+    "mtime": 1795005488.3655448,
+    "seen": 1795027547.9967806,
+    "ast_hash": "ec47d95e4e985652894c0c255ba68fc7",
+    "semantic_hash": "ec47d95e4e985652894c0c255ba68fc7"
+  },
+  "clean_data/forums/My_noob_build.md": {
+    "mtime": 1795005488.3737442,
+    "seen": 1795027547.9967806,
+    "ast_hash": "b223fbe33b0d552285f33a5a5e2c674a",
+    "semantic_hash": "b223fbe33b0d552285f33a5a5e2c674a"
+  },
+  "clean_data/forums/My_warrior_farming_build-Fetch.md": {
+    "mtime": 1795005488.3970327,
+    "seen": 1795027547.9967806,
+    "ast_hash": "e11bc8512f8a691ce912399eefa17f5a",
+    "semantic_hash": "e11bc8512f8a691ce912399eefa17f5a"
+  },
+  "clean_data/forums/Mythics_and_crystal_gear.md": {
+    "mtime": 1795005488.4061308,
+    "seen": 1795027547.9967806,
+    "ast_hash": "70a57cf42b4655f47810ee1738410543",
+    "semantic_hash": "70a57cf42b4655f47810ee1738410543"
+  },
+  "clean_data/forums/Mythstones_and_creating_gear.md": {
+    "mtime": 1795005488.4096394,
+    "seen": 1795027547.9967806,
+    "ast_hash": "6aa802c8896e925a057b77675533615f",
+    "semantic_hash": "6aa802c8896e925a057b77675533615f"
+  },
+  "clean_data/forums/Nadrojis_Set_Bonus_Quest_Mythstones_and_Adventure_Mythic.md": {
+    "mtime": 1795005488.413766,
+    "seen": 1795027547.9967806,
+    "ast_hash": "ef9616c14cad2c8492c1b48a9eb54f81",
+    "semantic_hash": "ef9616c14cad2c8492c1b48a9eb54f81"
+  },
+  "clean_data/forums/Need_help_for_23_version_wizard_build.md": {
+    "mtime": 1795005488.417794,
+    "seen": 1795027547.9967806,
+    "ast_hash": "37206deadaad398714e2c95306140819",
+    "semantic_hash": "37206deadaad398714e2c95306140819"
+  },
+  "clean_data/forums/Need_help_please.md": {
+    "mtime": 1795005488.4218647,
+    "seen": 1795027547.9967806,
+    "ast_hash": "6cc10951b178f758cf86c942c54f17b8",
+    "semantic_hash": "6cc10951b178f758cf86c942c54f17b8"
+  },
+  "clean_data/forums/Need_help_wizard_ice_torrent_build.md": {
+    "mtime": 1795005488.4254484,
+    "seen": 1795027547.9967806,
+    "ast_hash": "38c8fad6a3dcf35c51e435a07ac22c19",
+    "semantic_hash": "38c8fad6a3dcf35c51e435a07ac22c19"
+  },
+  "clean_data/forums/Need_warrior_build_23.md": {
+    "mtime": 1795005488.4291131,
+    "seen": 1795027547.9967806,
+    "ast_hash": "962f6be5b47fd39893037a20cd294089",
+    "semantic_hash": "962f6be5b47fd39893037a20cd294089"
+  },
+  "clean_data/forums/Need_your_opinions.md": {
+    "mtime": 1795005488.4314907,
+    "seen": 1795027547.9967806,
+    "ast_hash": "594849861a48c83abe24083d83b3fdac",
+    "semantic_hash": "594849861a48c83abe24083d83b3fdac"
+  },
+  "clean_data/forums/New_Player_-_Need_a_Bit_of_Guidance.md": {
+    "mtime": 1795005488.442858,
+    "seen": 1795027547.9967806,
+    "ast_hash": "4873f057324112289842dad076c037fc",
+    "semantic_hash": "4873f057324112289842dad076c037fc"
+  },
+  "clean_data/forums/New_Players_Keep_These_Items.md": {
+    "mtime": 1795005488.4624364,
+    "seen": 1795027547.9967806,
+    "ast_hash": "984a307c5fdf093008e78c6028cb1479",
+    "semantic_hash": "984a307c5fdf093008e78c6028cb1479"
+  },
+  "clean_data/forums/New_guide_VideoAudio__Commentary.md": {
+    "mtime": 1795005488.435305,
+    "seen": 1795027547.9967806,
+    "ast_hash": "a246799418686b744916361292f31401",
+    "semantic_hash": "a246799418686b744916361292f31401"
+  },
+  "clean_data/forums/New_player.md": {
+    "mtime": 1795005488.437838,
+    "seen": 1795027547.9967806,
+    "ast_hash": "cbbc665ceaec220a64ead67bea53d281",
+    "semantic_hash": "cbbc665ceaec220a64ead67bea53d281"
+  },
+  "clean_data/forums/New_players_ask_your_question_and_you_will_get_replies.md": {
+    "mtime": 1795005488.457873,
+    "seen": 1795027547.9967806,
+    "ast_hash": "349f847c6a0cdeba8e4fcec0d14efd33",
+    "semantic_hash": "349f847c6a0cdeba8e4fcec0d14efd33"
+  },
+  "clean_data/forums/New_user_user_with_the_rogue.md": {
+    "mtime": 1795005488.464643,
+    "seen": 1795027547.9967806,
+    "ast_hash": "247638922b331b73e3725004af130f52",
+    "semantic_hash": "247638922b331b73e3725004af130f52"
+  },
+  "clean_data/forums/New_wizard_needs_some_help_on_stats_and_skills.md": {
+    "mtime": 1795005488.469855,
+    "seen": 1795027547.9967806,
+    "ast_hash": "c58f34d3cd0137e4ae3d544ea6a6323b",
+    "semantic_hash": "c58f34d3cd0137e4ae3d544ea6a6323b"
+  },
+  "clean_data/forums/Newb_guide_101.md": {
+    "mtime": 1795005488.4766927,
+    "seen": 1795027547.9967806,
+    "ast_hash": "61ad36e73e3ab3627ff8428c1f5619e5",
+    "semantic_hash": "61ad36e73e3ab3627ff8428c1f5619e5"
+  },
+  "clean_data/forums/Newbie_here.md": {
+    "mtime": 1795005488.479725,
+    "seen": 1795027547.9967806,
+    "ast_hash": "713a593b5037b32911c701afa740b5c7",
+    "semantic_hash": "713a593b5037b32911c701afa740b5c7"
+  },
+  "clean_data/forums/Newbie_question.md": {
+    "mtime": 1795005488.483742,
+    "seen": 1795027547.9967806,
+    "ast_hash": "fb345f6915af33dd2701f6a8df6208f9",
+    "semantic_hash": "fb345f6915af33dd2701f6a8df6208f9"
+  },
+  "clean_data/forums/Newbie_question_9320.md": {
+    "mtime": 1795005488.4868724,
+    "seen": 1795027547.9967806,
+    "ast_hash": "764eb5ad26901cf5fc5db7a07fc13484",
+    "semantic_hash": "764eb5ad26901cf5fc5db7a07fc13484"
+  },
+  "clean_data/forums/No1KnowzMe_Warrior_Legend_Build.md": {
+    "mtime": 1795005488.492012,
+    "seen": 1795027547.9967806,
+    "ast_hash": "c4cc80113816c494ce071be4846f4856",
+    "semantic_hash": "c4cc80113816c494ce071be4846f4856"
+  },
+  "clean_data/forums/No_love_on_Wizard_Reactor_Set_build.md": {
+    "mtime": 1795005488.4955597,
+    "seen": 1795027547.9967806,
+    "ast_hash": "77cf39e19cf2fddf6bb5ac866e394bb8",
+    "semantic_hash": "77cf39e19cf2fddf6bb5ac866e394bb8"
+  },
+  "clean_data/forums/Noob_question.md": {
+    "mtime": 1795005488.4986534,
+    "seen": 1795027547.9967806,
+    "ast_hash": "9a8a9b0cf235060287206aec317f8053",
+    "semantic_hash": "9a8a9b0cf235060287206aec317f8053"
+  },
+  "clean_data/forums/Not_so_Lazy_Bow_Rouge_Build_revised.md": {
+    "mtime": 1795005488.5102057,
+    "seen": 1795027547.9967806,
+    "ast_hash": "8472ed3ab1dc0de64ee48b483b28e180",
+    "semantic_hash": "8472ed3ab1dc0de64ee48b483b28e180"
+  },
+  "clean_data/forums/Old_but_Gold_frostfire_and_Arcanist_build.md": {
+    "mtime": 1795005488.514294,
+    "seen": 1795027547.9967806,
+    "ast_hash": "b4c5d58ef70c99e72935da3888f82a35",
+    "semantic_hash": "b4c5d58ef70c99e72935da3888f82a35"
+  },
+  "clean_data/forums/One_good_reason_that_everyone_should_play_with_jaspers.md": {
+    "mtime": 1795005488.517846,
+    "seen": 1795027547.9967806,
+    "ast_hash": "778c374ca9c5ed4f2aefc73a2c5b093a",
+    "semantic_hash": "778c374ca9c5ed4f2aefc73a2c5b093a"
+  },
+  "clean_data/forums/One_month_play_building_Newbie.md": {
+    "mtime": 1795005488.5228603,
+    "seen": 1795027547.9967806,
+    "ast_hash": "738b1ebb3a4f3267cc0a1b9a5de33013",
+    "semantic_hash": "738b1ebb3a4f3267cc0a1b9a5de33013"
+  },
+  "clean_data/forums/One_punch_cyclone_build_100_block30_BUILD.md": {
+    "mtime": 1795005488.534933,
+    "seen": 1795027547.9967806,
+    "ast_hash": "3e626048856d2a72a6924ebd1eb2804b",
+    "semantic_hash": "3e626048856d2a72a6924ebd1eb2804b"
+  },
+  "clean_data/forums/Orbit_-_Discordance_Orb_Reactor_Wizard_PvP.md": {
+    "mtime": 1795005488.5427697,
+    "seen": 1795027547.9967806,
+    "ast_hash": "49d6c70b172e81ef2cf160385c146f3f",
+    "semantic_hash": "49d6c70b172e81ef2cf160385c146f3f"
+  },
+  "clean_data/forums/PVEHireling_WIZ_Calamity_Built_-_Build_UpdateVideo_-_072816.md": {
+    "mtime": 1795005488.6368492,
+    "seen": 1795027547.9967806,
+    "ast_hash": "a5972e5b48632c0fe1a894c12e4319d2",
+    "semantic_hash": "a5972e5b48632c0fe1a894c12e4319d2"
+  },
+  "clean_data/forums/PVE_-_No_HIRELING_Max_Adventure_warrior.md": {
+    "mtime": 1795005488.6123333,
+    "seen": 1795027547.9967806,
+    "ast_hash": "b04c6ab50059f638165aa69d4850aa19",
+    "semantic_hash": "b04c6ab50059f638165aa69d4850aa19"
+  },
+  "clean_data/forums/PVE_Poison_Enchantress_Build_14_Sextillion_DMG_floor_M3_3500.md": {
+    "mtime": 1795005488.6220572,
+    "seen": 1795027547.9967806,
+    "ast_hash": "a5228562c04d1bde8786c88a80eb20bc",
+    "semantic_hash": "a5228562c04d1bde8786c88a80eb20bc"
+  },
+  "clean_data/forums/PVP_Building_Guide_for_Newbie.md": {
+    "mtime": 1795005488.6439383,
+    "seen": 1795027547.9967806,
+    "ast_hash": "9b24db7c24a17ad075384f1faa763aa8",
+    "semantic_hash": "9b24db7c24a17ad075384f1faa763aa8"
+  },
+  "clean_data/forums/PVP_TopEternal1_WIZ_BUILD_23.md": {
+    "mtime": 1795005488.6530325,
+    "seen": 1795027547.9967806,
+    "ast_hash": "f0d6d01ebebe4b260598d78b4f75d080",
+    "semantic_hash": "f0d6d01ebebe4b260598d78b4f75d080"
+  },
+  "clean_data/forums/PVP_dead_kills.md": {
+    "mtime": 1795005488.6469865,
+    "seen": 1795027547.9967806,
+    "ast_hash": "cfb8205c250feb3c2e2f29067a836f86",
+    "semantic_hash": "cfb8205c250feb3c2e2f29067a836f86"
+  },
+  "clean_data/forums/Patch_23_a_viable_and_fun_ascendant_build_for_day_1_Manic_Macross_Missile_Massacre_Madness_build_pve_wizard.md": {
+    "mtime": 1795005488.5545695,
+    "seen": 1795027547.9967806,
+    "ast_hash": "c001aed47bf656fe3d1f3b8a02e2da96",
+    "semantic_hash": "c001aed47bf656fe3d1f3b8a02e2da96"
+  },
+  "clean_data/forums/Permafrost_Bonus__Druidic_Bonus_Multi_Element_Build_Wizard.md": {
+    "mtime": 1795005488.5597003,
+    "seen": 1795027547.9967806,
+    "ast_hash": "068ec0ae89e469177f7ccdbef759c763",
+    "semantic_hash": "068ec0ae89e469177f7ccdbef759c763"
+  },
+  "clean_data/forums/Permastealth_Build.md": {
+    "mtime": 1795005488.56523,
+    "seen": 1795027547.9967806,
+    "ast_hash": "93d01cdc4bafb9813a91ba43317c9242",
+    "semantic_hash": "93d01cdc4bafb9813a91ba43317c9242"
+  },
+  "clean_data/forums/Personal_farming_guide_for_beginners.md": {
+    "mtime": 1795005488.5677543,
+    "seen": 1795027547.9967806,
+    "ast_hash": "3682061d07a1846283472a7787eb448e",
+    "semantic_hash": "3682061d07a1846283472a7787eb448e"
+  },
+  "clean_data/forums/Pet_Shop.md": {
+    "mtime": 1795005488.5707955,
+    "seen": 1795027547.9967806,
+    "ast_hash": "bbeb4e7c0d5f5175f0df26d3f58314c2",
+    "semantic_hash": "bbeb4e7c0d5f5175f0df26d3f58314c2"
+  },
+  "clean_data/forums/Pets.md": {
+    "mtime": 1795005488.5737898,
+    "seen": 1795027547.9967806,
+    "ast_hash": "bad17a6aa13b51f4fce6407a74bb59e0",
+    "semantic_hash": "bad17a6aa13b51f4fce6407a74bb59e0"
+  },
+  "clean_data/forums/Pics_of_affix_tables.md": {
+    "mtime": 1795005488.576746,
+    "seen": 1795027547.9967806,
+    "ast_hash": "dbd8bd2118efb8be7bb043a22f44c535",
+    "semantic_hash": "dbd8bd2118efb8be7bb043a22f44c535"
+  },
+  "clean_data/forums/Poison_CloudsToxic.md": {
+    "mtime": 1795005488.582477,
+    "seen": 1795027547.9967806,
+    "ast_hash": "f394e974a656ef8cb899035c8ba6e1b7",
+    "semantic_hash": "f394e974a656ef8cb899035c8ba6e1b7"
+  },
+  "clean_data/forums/Poison_Knightscharge_Warrior_Farming_Build_with_Hireling_-_Mythic_3_lvl_600_with_Epiphany.md": {
+    "mtime": 1795005488.5889645,
+    "seen": 1795027547.9967806,
+    "ast_hash": "824cbbf8031f39d55ee37e3ae26aec61",
+    "semantic_hash": "824cbbf8031f39d55ee37e3ae26aec61"
+  },
+  "clean_data/forums/Proc_Build_Rogue.md": {
+    "mtime": 1795005488.591125,
+    "seen": 1795027547.9967806,
+    "ast_hash": "706d24e7d2a76d96c0b175f2172d3696",
+    "semantic_hash": "706d24e7d2a76d96c0b175f2172d3696"
+  },
+  "clean_data/forums/Punch_Me_Till_You_Die_Build_PVP_top_10_eternal_div_1.md": {
+    "mtime": 1795005488.6046023,
+    "seen": 1795027547.9967806,
+    "ast_hash": "b18eb336c92bb5d5ec4b0bdaf97fcaf3",
+    "semantic_hash": "b18eb336c92bb5d5ec4b0bdaf97fcaf3"
+  },
+  "clean_data/forums/Purple_candy_goes_BOOM_PvE_floor_climbing_build.md": {
+    "mtime": 1795005488.6079717,
+    "seen": 1795027547.9967806,
+    "ast_hash": "e85c9511fe4d8a72418288f059da54f8",
+    "semantic_hash": "e85c9511fe4d8a72418288f059da54f8"
+  },
+  "clean_data/forums/PvE_Trex_Warrior_Build_w_Wizard_Hireling.md": {
+    "mtime": 1795005488.6261125,
+    "seen": 1795027547.9967806,
+    "ast_hash": "28bdbed86bc0f22f41df979d610ee103",
+    "semantic_hash": "28bdbed86bc0f22f41df979d610ee103"
+  },
+  "clean_data/forums/Pvp_advice_against_cerebral_vortex_and_torrent_in_arena.md": {
+    "mtime": 1795005488.6404076,
+    "seen": 1795027547.9967806,
+    "ast_hash": "adb3cd0aa47c5071c6e0e60f2a4dcc86",
+    "semantic_hash": "adb3cd0aa47c5071c6e0e60f2a4dcc86"
+  },
+  "clean_data/forums/Quadrillion_DamageArcane__Plagued__Frozen_DQ_23_-Universal_Pull.md": {
+    "mtime": 1795005488.6608324,
+    "seen": 1795027547.9967806,
+    "ast_hash": "eab28b8babbcc726fa0fa51d86c5fa25",
+    "semantic_hash": "eab28b8babbcc726fa0fa51d86c5fa25"
+  },
+  "clean_data/forums/Que_me_dicen.md": {
+    "mtime": 1795005488.6646545,
+    "seen": 1795027547.9967806,
+    "ast_hash": "ac799e77965065cc08e064248d6de162",
+    "semantic_hash": "ac799e77965065cc08e064248d6de162"
+  },
+  "clean_data/forums/Question_about_legendex_farming.md": {
+    "mtime": 1795005488.668241,
+    "seen": 1795027547.9967806,
+    "ast_hash": "c38386d001f034f64df14579fc40e440",
+    "semantic_hash": "c38386d001f034f64df14579fc40e440"
+  },
+  "clean_data/forums/Question_on_eternal_map.md": {
+    "mtime": 1795005488.6702569,
+    "seen": 1795027547.9967806,
+    "ast_hash": "0b3856df40af431d60ea858a8fedd1f5",
+    "semantic_hash": "0b3856df40af431d60ea858a8fedd1f5"
+  },
+  "clean_data/forums/Question_related_to_damage_numbers.md": {
+    "mtime": 1795005488.6733081,
+    "seen": 1795027547.9967806,
+    "ast_hash": "fb4a1edeb59f3c5f387995a844bf9928",
+    "semantic_hash": "fb4a1edeb59f3c5f387995a844bf9928"
+  },
+  "clean_data/forums/Rate.md": {
+    "mtime": 1795005488.6763096,
+    "seen": 1795027547.9967806,
+    "ast_hash": "d14231f05f964312791bb283cf5d700d",
+    "semantic_hash": "d14231f05f964312791bb283cf5d700d"
+  },
+  "clean_data/forums/Reached_max_level_best_wizard_pvp_build.md": {
+    "mtime": 1795005488.6798527,
+    "seen": 1795027547.9967806,
+    "ast_hash": "9666ad448950b72ce5d5cce706ef080e",
+    "semantic_hash": "9666ad448950b72ce5d5cce706ef080e"
+  },
+  "clean_data/forums/Read_this_before_posting.md": {
+    "mtime": 1795005488.682891,
+    "seen": 1795027547.9967806,
+    "ast_hash": "4a88e10b603aee2229c36947fa333860",
+    "semantic_hash": "4a88e10b603aee2229c36947fa333860"
+  },
+  "clean_data/forums/Real_Beginner_Guide_for_floors_200DmgCrit_dmg_and_Chance.md": {
+    "mtime": 1795005488.6907275,
+    "seen": 1795027547.9967806,
+    "ast_hash": "3226322882bd88143177c8ab4b3fb74f",
+    "semantic_hash": "3226322882bd88143177c8ab4b3fb74f"
+  },
+  "clean_data/forums/Reflect_Block_Build_Warrior.md": {
+    "mtime": 1795005488.6955037,
+    "seen": 1795027547.9967806,
+    "ast_hash": "6ee09195c61eaec58dfacc12fc3b6e57",
+    "semantic_hash": "6ee09195c61eaec58dfacc12fc3b6e57"
+  },
+  "clean_data/forums/Reflect_Damage_-_A_New_Look_Plus_Enemy_Element_DMG.md": {
+    "mtime": 1795005488.7010794,
+    "seen": 1795027547.9967806,
+    "ast_hash": "14265d723f319a96c7b0f702c211a698",
+    "semantic_hash": "14265d723f319a96c7b0f702c211a698"
+  },
+  "clean_data/forums/Request_Need_Gold_Farming_and_Guide_for_Warrior.md": {
+    "mtime": 1795005488.70445,
+    "seen": 1795027547.9967806,
+    "ast_hash": "0f9de4b0949da86c791f97179f2ef40d",
+    "semantic_hash": "0f9de4b0949da86c791f97179f2ef40d"
+  },
+  "clean_data/forums/Rogue_Farming__.md": {
+    "mtime": 1795005488.7168894,
+    "seen": 1795027547.9967806,
+    "ast_hash": "625dce96dae9ac459d62e80245f8ef01",
+    "semantic_hash": "625dce96dae9ac459d62e80245f8ef01"
+  },
+  "clean_data/forums/Rogue_Flintlock_PVE_Build_Miss_Fortune.md": {
+    "mtime": 1795005488.7258236,
+    "seen": 1795027547.9967806,
+    "ast_hash": "9b4b281cd646b909c0474b014b6a5c56",
+    "semantic_hash": "9b4b281cd646b909c0474b014b6a5c56"
+  },
+  "clean_data/forums/Rogue_Level_99_Gameplay_Video.md": {
+    "mtime": 1795005488.7497292,
+    "seen": 1795027547.9967806,
+    "ast_hash": "9e3dd0079a2c5898afc33383087e4db2",
+    "semantic_hash": "9e3dd0079a2c5898afc33383087e4db2"
+  },
+  "clean_data/forums/Rogue_and_wiz_end_game_build_25.md": {
+    "mtime": 1795005488.7133794,
+    "seen": 1795027547.9967806,
+    "ast_hash": "5857a040dba7b50625d611cb5be62248",
+    "semantic_hash": "5857a040dba7b50625d611cb5be62248"
+  },
+  "clean_data/forums/Rogue_hireling_pvm_build_rocket_launcher.md": {
+    "mtime": 1795005488.7325623,
+    "seen": 1795027547.9967806,
+    "ast_hash": "0736bb95148c4fc67e81e397c1b739a4",
+    "semantic_hash": "0736bb95148c4fc67e81e397c1b739a4"
+  },
+  "clean_data/forums/Rouge_Gun_build_30.md": {
+    "mtime": 1795005488.7529986,
+    "seen": 1795027547.9967806,
+    "ast_hash": "ae152fbfb23e52c6021a9bf497b917af",
+    "semantic_hash": "ae152fbfb23e52c6021a9bf497b917af"
+  },
+  "clean_data/forums/Rouqe_bow_type_build_please.md": {
+    "mtime": 1795005488.756865,
+    "seen": 1795027547.9967806,
+    "ast_hash": "98b2b9f476a38a5f7895a2c0eec6aa46",
+    "semantic_hash": "98b2b9f476a38a5f7895a2c0eec6aa46"
+  },
+  "clean_data/forums/Set_Affix_Bonus_Negative_Affixes.md": {
+    "mtime": 1795005488.7615356,
+    "seen": 1795027547.9967806,
+    "ast_hash": "80cb08ba8c9a214632204eee2e799e13",
+    "semantic_hash": "80cb08ba8c9a214632204eee2e799e13"
+  },
+  "clean_data/forums/Set_and_Enemy_Affixes.md": {
+    "mtime": 1795005488.7701206,
+    "seen": 1795027547.9967806,
+    "ast_hash": "893610e500c3b3c8c3306a981d92fd6a",
+    "semantic_hash": "893610e500c3b3c8c3306a981d92fd6a"
+  },
+  "clean_data/forums/Seven_deadly_Sin_pet.md": {
+    "mtime": 1795005488.7731183,
+    "seen": 1795027547.9967806,
+    "ast_hash": "d52b4b6bd608a145f19e35407af3b218",
+    "semantic_hash": "d52b4b6bd608a145f19e35407af3b218"
+  },
+  "clean_data/forums/Share_100_Block_build_Warrior.md": {
+    "mtime": 1795005488.7766402,
+    "seen": 1795027547.9967806,
+    "ast_hash": "343a93f4a5fee8e2decf7c3563659a6a",
+    "semantic_hash": "343a93f4a5fee8e2decf7c3563659a6a"
+  },
+  "clean_data/forums/Shelly_Rogue__Flintlock_User_Build.md": {
+    "mtime": 1795005488.7806902,
+    "seen": 1795027547.9967806,
+    "ast_hash": "906989c9e4d88dcf94735cb103b6547c",
+    "semantic_hash": "906989c9e4d88dcf94735cb103b6547c"
+  },
+  "clean_data/forums/Shrines.md": {
+    "mtime": 1795005488.78369,
+    "seen": 1795027547.9967806,
+    "ast_hash": "4c33f2d7b4948de0d3bbb1eea62ab306",
+    "semantic_hash": "4c33f2d7b4948de0d3bbb1eea62ab306"
+  },
+  "clean_data/forums/Skauls_Hierarchy_of_Tips_and_Tricks_SHTT_25_WIP_as_of_82726.md": {
+    "mtime": 1795005488.8053343,
+    "seen": 1795027547.9967806,
+    "ast_hash": "181ccf2426f2965fab4a9f2c950159f0",
+    "semantic_hash": "181ccf2426f2965fab4a9f2c950159f0"
+  },
+  "clean_data/forums/Skill_points.md": {
+    "mtime": 1795005488.8078692,
+    "seen": 1795027547.9967806,
+    "ast_hash": "c367f4adee3cb84ebd7441b1d4dba34e",
+    "semantic_hash": "c367f4adee3cb84ebd7441b1d4dba34e"
+  },
+  "clean_data/forums/Skills.md": {
+    "mtime": 1795005488.810432,
+    "seen": 1795027547.9967806,
+    "ast_hash": "dc350826b712663414560b24f4049b4e",
+    "semantic_hash": "dc350826b712663414560b24f4049b4e"
+  },
+  "clean_data/forums/Skullshield.md": {
+    "mtime": 1795005488.8144264,
+    "seen": 1795027547.9967806,
+    "ast_hash": "9f92b44ea171180054446bba6011876d",
+    "semantic_hash": "9f92b44ea171180054446bba6011876d"
+  },
+  "clean_data/forums/Slimes_Bad_Skill.md": {
+    "mtime": 1795005488.8169408,
+    "seen": 1795027547.9967806,
+    "ast_hash": "80272b3670823ff1c4854b3079b0af55",
+    "semantic_hash": "80272b3670823ff1c4854b3079b0af55"
+  },
+  "clean_data/forums/Small_Guides_For_Newbies__Farming_Leveling_Equipment.md": {
+    "mtime": 1795005488.8275306,
+    "seen": 1795027547.9967806,
+    "ast_hash": "5328164c1f228d989cc4833da561e63c",
+    "semantic_hash": "5328164c1f228d989cc4833da561e63c"
+  },
+  "clean_data/forums/Some_Help_with_Game_Mechanics_Please.md": {
+    "mtime": 1795005488.841342,
+    "seen": 1795027547.9967806,
+    "ast_hash": "9b856bd5eed786ceb064910d0e68b75a",
+    "semantic_hash": "9b856bd5eed786ceb064910d0e68b75a"
+  },
+  "clean_data/forums/Start_from_Zero.md": {
+    "mtime": 1795005488.845308,
+    "seen": 1795027547.9967806,
+    "ast_hash": "0833d88b7b1ff359c7f78e9f3b72e595",
+    "semantic_hash": "0833d88b7b1ff359c7f78e9f3b72e595"
+  },
+  "clean_data/forums/Starting_Items_for_Newb_WizardMage.md": {
+    "mtime": 1795005488.848981,
+    "seen": 1795027547.9967806,
+    "ast_hash": "0eb8f43b7b70e752fb14ea4e4f9d32c7",
+    "semantic_hash": "0eb8f43b7b70e752fb14ea4e4f9d32c7"
+  },
+  "clean_data/forums/Stealth_Builds_Rogue.md": {
+    "mtime": 1795005488.854535,
+    "seen": 1795027547.9967806,
+    "ast_hash": "8a2cb8795fec205dd79851368a301ece",
+    "semantic_hash": "8a2cb8795fec205dd79851368a301ece"
+  },
+  "clean_data/forums/Step_by_Step_guide_to_maxing_farming_stats.md": {
+    "mtime": 1795005488.8676574,
+    "seen": 1795027547.9967806,
+    "ast_hash": "41485dfbf2b970d91317698de277901f",
+    "semantic_hash": "41485dfbf2b970d91317698de277901f"
+  },
+  "clean_data/forums/Summoner_wizard_help_please.md": {
+    "mtime": 1795005488.8722217,
+    "seen": 1795027547.9967806,
+    "ast_hash": "989c4a0537e50bd2c2668ac2139d940a",
+    "semantic_hash": "989c4a0537e50bd2c2668ac2139d940a"
+  },
+  "clean_data/forums/T-Shock_Build_-1_Build_for_all_Classes_Patch_21_Hyped.md": {
+    "mtime": 1795005488.8779397,
+    "seen": 1795027547.9967806,
+    "ast_hash": "1a6f94819317ab58a8b9c2949a81e1c1",
+    "semantic_hash": "1a6f94819317ab58a8b9c2949a81e1c1"
+  },
+  "clean_data/forums/The_1st_rouge_fire_type__pve_build.md": {
+    "mtime": 1795005488.8813112,
+    "seen": 1795027547.9967806,
+    "ast_hash": "46d74d116e1327886910abeaa4fd4dc6",
+    "semantic_hash": "46d74d116e1327886910abeaa4fd4dc6"
+  },
+  "clean_data/forums/The_Aftermath_Build_WIZARD_GUIDE.md": {
+    "mtime": 1795005488.910977,
+    "seen": 1795027547.9978023,
+    "ast_hash": "f75f0d2eaa9361402704bd53d9cab243",
+    "semantic_hash": "f75f0d2eaa9361402704bd53d9cab243"
+  },
+  "clean_data/forums/The_Apocalypse_Wizard_build.md": {
+    "mtime": 1795005488.9163072,
+    "seen": 1795027547.9978023,
+    "ast_hash": "5b39f9e35037bc7130ca7a9d327366bd",
+    "semantic_hash": "5b39f9e35037bc7130ca7a9d327366bd"
+  },
+  "clean_data/forums/The_Apocalypse_wizard_PvP_guide.md": {
+    "mtime": 1795005488.9198766,
+    "seen": 1795027547.9978023,
+    "ast_hash": "3b558b02f39c930837036fbbbf1ef309",
+    "semantic_hash": "3b558b02f39c930837036fbbbf1ef309"
+  },
+  "clean_data/forums/The_Chimera_build_experiment_wizard_version.md": {
+    "mtime": 1795005488.9248717,
+    "seen": 1795027547.9978023,
+    "ast_hash": "720c77b1d7b7c076fa6784fb4e05597d",
+    "semantic_hash": "720c77b1d7b7c076fa6784fb4e05597d"
+  },
+  "clean_data/forums/The_DQ_Builds_Compendium.md": {
+    "mtime": 1795005488.938222,
+    "seen": 1795027547.9978023,
+    "ast_hash": "fc9d843d76a8054a35cdf564156871fb",
+    "semantic_hash": "fc9d843d76a8054a35cdf564156871fb"
+  },
+  "clean_data/forums/The_Mayhem_kill_or_be_killed_wizard_build.md": {
+    "mtime": 1795005488.9445286,
+    "seen": 1795027547.9978023,
+    "ast_hash": "d231a7ec1d20fbe98919b70d5b82f92b",
+    "semantic_hash": "d231a7ec1d20fbe98919b70d5b82f92b"
+  },
+  "clean_data/forums/The_Really_Very_Nasty_Assassin_PVP_Build.md": {
+    "mtime": 1795005488.9511323,
+    "seen": 1795027547.9978023,
+    "ast_hash": "4b3f22161d3bc22670bd732071ba2a55",
+    "semantic_hash": "4b3f22161d3bc22670bd732071ba2a55"
+  },
+  "clean_data/forums/The_Rise_of_the_Bloody_Hell_Summoner_Wizard_Summoner_MaintoonHireling_Farm_Build.md": {
+    "mtime": 1795005488.9680655,
+    "seen": 1795027547.9978023,
+    "ast_hash": "f6d1845ae15441d87565a08ad93736f4",
+    "semantic_hash": "f6d1845ae15441d87565a08ad93736f4"
+  },
+  "clean_data/forums/The_Running_Man_Build_Farm_Build_30_Eternals_Included.md": {
+    "mtime": 1795005488.9721558,
+    "seen": 1795027547.9978023,
+    "ast_hash": "6936c63541cb888aed4826b408029b01",
+    "semantic_hash": "6936c63541cb888aed4826b408029b01"
+  },
+  "clean_data/forums/The_Running_Man_Warrior_Build_PvP__PvE_2_in_1.md": {
+    "mtime": 1795005488.9819722,
+    "seen": 1795027547.9978023,
+    "ast_hash": "59752fb893dbc3fbf2beeaff938c27f6",
+    "semantic_hash": "59752fb893dbc3fbf2beeaff938c27f6"
+  },
+  "clean_data/forums/The_Seasonal_Maidens_Rogue_Build__Discordance_Chakram_Orb_Reactor_Build_PvE_Patch_25.md": {
+    "mtime": 1795005489.0477557,
+    "seen": 1795027547.9978023,
+    "ast_hash": "57b1eb952fd420fc6192fe302e658b1e",
+    "semantic_hash": "57b1eb952fd420fc6192fe302e658b1e"
+  },
+  "clean_data/forums/The_Snowbringer_wizard_farm_build.md": {
+    "mtime": 1795005489.0512938,
+    "seen": 1795027547.9978023,
+    "ast_hash": "200eb82a99dcdff170fd4a4ea50103e4",
+    "semantic_hash": "200eb82a99dcdff170fd4a4ea50103e4"
+  },
+  "clean_data/forums/The_Snowman_PVP_build.md": {
+    "mtime": 1795005489.055706,
+    "seen": 1795027547.9978023,
+    "ast_hash": "fc46272ffd6234bda229a59f45a5a6fa",
+    "semantic_hash": "fc46272ffd6234bda229a59f45a5a6fa"
+  },
+  "clean_data/forums/The_Wizard_DoT_Master_Sorcery_Fester__Inferno.md": {
+    "mtime": 1795005489.076162,
+    "seen": 1795027547.9978023,
+    "ast_hash": "f628eb52ad14252f8272e21ff5709228",
+    "semantic_hash": "f628eb52ad14252f8272e21ff5709228"
+  },
+  "clean_data/forums/The_chimera_farming_build.md": {
+    "mtime": 1795005488.9310174,
+    "seen": 1795027547.9978023,
+    "ast_hash": "fb1600282535adcaef4c908064512537",
+    "semantic_hash": "fb1600282535adcaef4c908064512537"
+  },
+  "clean_data/forums/The_snowman_pvp_build_revisited.md": {
+    "mtime": 1795005489.0692031,
+    "seen": 1795027547.9978023,
+    "ast_hash": "8a19691a6e2c7934ac2fabced8bfbee5",
+    "semantic_hash": "8a19691a6e2c7934ac2fabced8bfbee5"
+  },
+  "clean_data/forums/Theorycraft_or_How_to_Destroy_the_Game_World.md": {
+    "mtime": 1795005489.1577673,
+    "seen": 1795027547.9978023,
+    "ast_hash": "677e1acbec51a5897345f687d11e71af",
+    "semantic_hash": "677e1acbec51a5897345f687d11e71af"
+  },
+  "clean_data/forums/Tip_on_CrystalObsidian_crafting.md": {
+    "mtime": 1795005489.1623223,
+    "seen": 1795027547.9978023,
+    "ast_hash": "6679b1f0d4fe86d23d975c27a19a2534",
+    "semantic_hash": "6679b1f0d4fe86d23d975c27a19a2534"
+  },
+  "clean_data/forums/Tips_for_new_gamers.md": {
+    "mtime": 1795005489.167696,
+    "seen": 1795027547.9978023,
+    "ast_hash": "aa6fc7df3a5d68373c70c691780c5afd",
+    "semantic_hash": "aa6fc7df3a5d68373c70c691780c5afd"
+  },
+  "clean_data/forums/Tips_on_farming_crystals.md": {
+    "mtime": 1795005489.170317,
+    "seen": 1795027547.9978023,
+    "ast_hash": "7ce76ebac3f5356b733adc7fa74ecb2c",
+    "semantic_hash": "7ce76ebac3f5356b733adc7fa74ecb2c"
+  },
+  "clean_data/forums/Trex_Warrior_with_Wizard_Hirling_30_PvE.md": {
+    "mtime": 1795005489.1768682,
+    "seen": 1795027547.9978023,
+    "ast_hash": "2832d93d62754dc296c3bcd4d7eb3c99",
+    "semantic_hash": "2832d93d62754dc296c3bcd4d7eb3c99"
+  },
+  "clean_data/forums/Twister_Galore_Build_Rogue.md": {
+    "mtime": 1795005489.181409,
+    "seen": 1795027547.9978023,
+    "ast_hash": "8aecbcba216f60558d5ec9712b57c89b",
+    "semantic_hash": "8aecbcba216f60558d5ec9712b57c89b"
+  },
+  "clean_data/forums/Ultra_Rapid_Fire_Build_ShockRoguePVE.md": {
+    "mtime": 1795005489.1854086,
+    "seen": 1795027547.9978023,
+    "ast_hash": "5d450c8c0711db74b0f3d2e9e5d414a0",
+    "semantic_hash": "5d450c8c0711db74b0f3d2e9e5d414a0"
+  },
+  "clean_data/forums/Unfinished_Rogue.md": {
+    "mtime": 1795005489.1940532,
+    "seen": 1795027547.9978023,
+    "ast_hash": "ea08e3280aa44e73ba27daa134f04dac",
+    "semantic_hash": "ea08e3280aa44e73ba27daa134f04dac"
+  },
+  "clean_data/forums/Universal_Rogue_Build_PVE_Patch_312.md": {
+    "mtime": 1795005489.1997027,
+    "seen": 1795027547.9978023,
+    "ast_hash": "4b13fc764ecfdcf0575570deb292570a",
+    "semantic_hash": "4b13fc764ecfdcf0575570deb292570a"
+  },
+  "clean_data/forums/Untouchable_wizard__PVE_ice_build.md": {
+    "mtime": 1795005489.2028615,
+    "seen": 1795027547.9978023,
+    "ast_hash": "81f5ecadf00e0fd79821044c0ee6d66c",
+    "semantic_hash": "81f5ecadf00e0fd79821044c0ee6d66c"
+  },
+  "clean_data/forums/Using_Obsidian.md": {
+    "mtime": 1795005489.2109132,
+    "seen": 1795027547.9978023,
+    "ast_hash": "4026e5c93c4ea833d4c8ad90c96fc0a7",
+    "semantic_hash": "4026e5c93c4ea833d4c8ad90c96fc0a7"
+  },
+  "clean_data/forums/Uzumaki_frozen_rasengan__PvE.md": {
+    "mtime": 1795005489.2169056,
+    "seen": 1795027547.9978023,
+    "ast_hash": "543f6b504807e132b2fc0927f4742cbe",
+    "semantic_hash": "543f6b504807e132b2fc0927f4742cbe"
+  },
+  "clean_data/forums/Veteran_Returning_-_and_needs_a_bit_of_help.md": {
+    "mtime": 1795005489.220636,
+    "seen": 1795027547.9978023,
+    "ast_hash": "3f14d2f20ca9305143584a0be1564977",
+    "semantic_hash": "3f14d2f20ca9305143584a0be1564977"
+  },
+  "clean_data/forums/WD__ED__Good_Teamwork.md": {
+    "mtime": 1795005489.2745173,
+    "seen": 1795027547.9978023,
+    "ast_hash": "e731aba5544a2cb93994560d9127a989",
+    "semantic_hash": "e731aba5544a2cb93994560d9127a989"
+  },
+  "clean_data/forums/Warrior_-_Itching_Skin.md": {
+    "mtime": 1795005489.224463,
+    "seen": 1795027547.9978023,
+    "ast_hash": "fe1c993e65b0248e143c6e33edeb7bca",
+    "semantic_hash": "fe1c993e65b0248e143c6e33edeb7bca"
+  },
+  "clean_data/forums/Warrior_Anti_Cartograher.md": {
+    "mtime": 1795005489.2307367,
+    "seen": 1795027547.9978023,
+    "ast_hash": "cee99c5e8a6963cc80cea3f9591bdbf1",
+    "semantic_hash": "cee99c5e8a6963cc80cea3f9591bdbf1"
+  },
+  "clean_data/forums/Warrior_BuildDQ23_Whirlwind__Earthshatter_-_Edited_thread-090516.md": {
+    "mtime": 1795005489.2347372,
+    "seen": 1795027547.9978023,
+    "ast_hash": "6c8c37dfec41bf54f3978d7b10f08c99",
+    "semantic_hash": "6c8c37dfec41bf54f3978d7b10f08c99"
+  },
+  "clean_data/forums/Warrior_Farm_Build_No_Hireling.md": {
+    "mtime": 1795005489.2377625,
+    "seen": 1795027547.9978023,
+    "ast_hash": "489718b6d90cc5bd0fb5a94356efb35a",
+    "semantic_hash": "489718b6d90cc5bd0fb5a94356efb35a"
+  },
+  "clean_data/forums/Warrior_MF_Build_-_Completing_the_Legendex_FAST.md": {
+    "mtime": 1795005489.2559433,
+    "seen": 1795027547.9978023,
+    "ast_hash": "853fc948186ba9c5f3be5b18daeb5cf7",
+    "semantic_hash": "853fc948186ba9c5f3be5b18daeb5cf7"
+  },
+  "clean_data/forums/Warrior_PVP_Build_Master_of_Evasion_20_Build.md": {
+    "mtime": 1795005489.2702334,
+    "seen": 1795027547.9978023,
+    "ast_hash": "7cee2408089c1316e00f1d2f851bcc78",
+    "semantic_hash": "7cee2408089c1316e00f1d2f851bcc78"
+  },
+  "clean_data/forums/Warrior_PVe_Arcanist_Sword.md": {
+    "mtime": 1795005489.2594712,
+    "seen": 1795027547.9978023,
+    "ast_hash": "04ad9d0424e006d163a2f74d9eeb0886",
+    "semantic_hash": "04ad9d0424e006d163a2f74d9eeb0886"
+  },
+  "clean_data/forums/Warrior_farm_duo_M3_500.md": {
+    "mtime": 1795005489.2428405,
+    "seen": 1795027547.9978023,
+    "ast_hash": "e709f7122ad1788a6091aca473f634e8",
+    "semantic_hash": "e709f7122ad1788a6091aca473f634e8"
+  },
+  "clean_data/forums/Warrior_fast_farming_build.md": {
+    "mtime": 1795005489.2478724,
+    "seen": 1795027547.9978023,
+    "ast_hash": "5ac8908875099b752697ff9aa0c249a4",
+    "semantic_hash": "5ac8908875099b752697ff9aa0c249a4"
+  },
+  "clean_data/forums/Weaken__Critical_Damage_Going_Beyond_Attack_Damage.md": {
+    "mtime": 1795005489.2811024,
+    "seen": 1795027547.9978023,
+    "ast_hash": "e5a8e252dbce5da50e567f48396f6a93",
+    "semantic_hash": "e5a8e252dbce5da50e567f48396f6a93"
+  },
+  "clean_data/forums/What_crystal_to_use.md": {
+    "mtime": 1795005489.2851012,
+    "seen": 1795027547.9978023,
+    "ast_hash": "6ccb9258a6d44f60ce445a95a0a59b52",
+    "semantic_hash": "6ccb9258a6d44f60ce445a95a0a59b52"
+  },
+  "clean_data/forums/What_is_the_use_of_crystal_that_change_nature_973.md": {
+    "mtime": 1795005489.2886434,
+    "seen": 1795027547.9978023,
+    "ast_hash": "f5ebac5bf49ef3a03a346d1b23cdf440",
+    "semantic_hash": "f5ebac5bf49ef3a03a346d1b23cdf440"
+  },
+  "clean_data/forums/Whats_the_max_cap_in_the_game.md": {
+    "mtime": 1795005489.291643,
+    "seen": 1795027547.9978023,
+    "ast_hash": "63ffad8bee001634884526aa88ca67d9",
+    "semantic_hash": "63ffad8bee001634884526aa88ca67d9"
+  },
+  "clean_data/forums/Where_to_farm_Larimar_and_Diamond.md": {
+    "mtime": 1795005489.2946482,
+    "seen": 1795027547.9978023,
+    "ast_hash": "43edb264b6f21821269f400a83f3bcad",
+    "semantic_hash": "43edb264b6f21821269f400a83f3bcad"
+  },
+  "clean_data/forums/Whirling_Blades_of_Death_Build.md": {
+    "mtime": 1795005489.302255,
+    "seen": 1795027547.9978023,
+    "ast_hash": "04f5a0696c7b1bc430dbbd35c25701df",
+    "semantic_hash": "04f5a0696c7b1bc430dbbd35c25701df"
+  },
+  "clean_data/forums/Whirlwind_Earthshatter_Warrior_Endgame_Viable.md": {
+    "mtime": 1795005489.309451,
+    "seen": 1795027547.9978023,
+    "ast_hash": "dd04e64853536ea0f51638bf01202f36",
+    "semantic_hash": "dd04e64853536ea0f51638bf01202f36"
+  },
+  "clean_data/forums/Whirlwind_warrior_build_bored_of_overpowered_rogueswizs.md": {
+    "mtime": 1795005489.3145244,
+    "seen": 1795027547.9978023,
+    "ast_hash": "00ba5e0fbb3c6faa149012f991cb1564",
+    "semantic_hash": "00ba5e0fbb3c6faa149012f991cb1564"
+  },
+  "clean_data/forums/Wiki.md": {
+    "mtime": 1795005489.320117,
+    "seen": 1795027547.9978023,
+    "ast_hash": "4978c9097c11a296407d72da213354ae",
+    "semantic_hash": "4978c9097c11a296407d72da213354ae"
+  },
+  "clean_data/forums/Will_of_the_Force-_Discordance_Chakram_Orb_Reactor_Rogue_Build_PvP_Patch_25.md": {
+    "mtime": 1795005489.3626735,
+    "seen": 1795027547.9978023,
+    "ast_hash": "fde642bf0dbcf4018a67997063846543",
+    "semantic_hash": "fde642bf0dbcf4018a67997063846543"
+  },
+  "clean_data/forums/Wizard_Build_EarthShaker_PVE_or_2V2_PVP_version_20_with_Video.md": {
+    "mtime": 1795005489.3788037,
+    "seen": 1795027547.9978023,
+    "ast_hash": "51533046e1e5060b7832e76656bf054e",
+    "semantic_hash": "51533046e1e5060b7832e76656bf054e"
+  },
+  "clean_data/forums/Wizard_Farming_Hybrid_30.md": {
+    "mtime": 1795005489.3820536,
+    "seen": 1795027547.9978023,
+    "ast_hash": "a1285dfc01503e6dee71cd32fe74648b",
+    "semantic_hash": "a1285dfc01503e6dee71cd32fe74648b"
+  },
+  "clean_data/forums/Wizard_Frozen_OrbReactor_Discordiance_build.md": {
+    "mtime": 1795005489.3900738,
+    "seen": 1795027547.9978023,
+    "ast_hash": "5362f1ab6135c173806619d1e2bbfd9b",
+    "semantic_hash": "5362f1ab6135c173806619d1e2bbfd9b"
+  },
+  "clean_data/forums/Wizard_PVE_100-300M3.md": {
+    "mtime": 1795005489.3981073,
+    "seen": 1795027547.9978023,
+    "ast_hash": "97efafa985caf446950b3d683281836c",
+    "semantic_hash": "97efafa985caf446950b3d683281836c"
+  },
+  "clean_data/forums/Wizard_Storm_Farm_Build_for_Below_floor_800.md": {
+    "mtime": 1795005489.411052,
+    "seen": 1795027547.9978023,
+    "ast_hash": "f5a1b2b39527d4122af4afdf54d0789b",
+    "semantic_hash": "f5a1b2b39527d4122af4afdf54d0789b"
+  },
+  "clean_data/forums/Wizard_Storm_Green_Garden_and_Mayhem_Full_Support_Debuff_Build_30_and_Rogue_Hireling_PermfrostFrozen_Build.md": {
+    "mtime": 1795005489.4162369,
+    "seen": 1795027547.9978023,
+    "ast_hash": "bbe22dd3b0b19460d2def035b1154977",
+    "semantic_hash": "bbe22dd3b0b19460d2def035b1154977"
+  },
+  "clean_data/forums/Wizard_hireling.md": {
+    "mtime": 1795005489.3930707,
+    "seen": 1795027547.9978023,
+    "ast_hash": "b3b1f4b0a2d5129977744172fd8d0e06",
+    "semantic_hash": "b3b1f4b0a2d5129977744172fd8d0e06"
+  },
+  "clean_data/forums/Wizard_pvp_30_skullshield_type.md": {
+    "mtime": 1795005489.4011502,
+    "seen": 1795027547.9978023,
+    "ast_hash": "1889603777d8785c904ebb7b99c5aab8",
+    "semantic_hash": "1889603777d8785c904ebb7b99c5aab8"
+  },
+  "clean_data/forums/Wizard_skull_build.md": {
+    "mtime": 1795005489.404702,
+    "seen": 1795027547.9978023,
+    "ast_hash": "cc1072939a0628ae8565c4d20ac1456a",
+    "semantic_hash": "cc1072939a0628ae8565c4d20ac1456a"
+  },
+  "clean_data/forums/XP_farm_build_with_the_dankest_of_wizards_blightedswamp_build_pve_wizardwarriorrogue_mythic_3_experience_farming_build.md": {
+    "mtime": 1795005489.4379678,
+    "seen": 1795027547.9978023,
+    "ast_hash": "c0c5892b35dbafc0d0ae093ba077bc46",
+    "semantic_hash": "c0c5892b35dbafc0d0ae093ba077bc46"
+  },
+  "clean_data/forums/XTREME_LOHKO_Rogue_Bow_PVP_GUIDE.md": {
+    "mtime": 1795005489.462489,
+    "seen": 1795027547.9978023,
+    "ast_hash": "205db72a3d1c127975a3a3673f7f9bef",
+    "semantic_hash": "205db72a3d1c127975a3a3673f7f9bef"
+  },
+  "clean_data/forums/build_Warrior_Whirlwind__Earthshatter_Updated_as_of_010316.md": {
+    "mtime": 1795005486.7583249,
+    "seen": 1795027547.9978023,
+    "ast_hash": "b3c75bbffc782f3e854656ba2102b0ab",
+    "semantic_hash": "b3c75bbffc782f3e854656ba2102b0ab"
+  },
+  "clean_data/forums/ghost_skull_Halloween_Themed_Build_using_the_new_Haunting_set_Spooky_Skeleton_Build_PvE_Wizard_build_skull_ghost.md": {
+    "mtime": 1795005487.337995,
+    "seen": 1795027547.9978023,
+    "ast_hash": "ce1ae561612faeed4729b456d92158a7",
+    "semantic_hash": "ce1ae561612faeed4729b456d92158a7"
+  },
+  "clean_data/wiki/Affixes.md": {
+    "mtime": 1795005485.7059948,
+    "seen": 1795027547.9978023,
+    "ast_hash": "cf6f56ca9e1e205a8660018cad2d0c05",
+    "semantic_hash": "cf6f56ca9e1e205a8660018cad2d0c05"
+  },
+  "clean_data/wiki/Affixes_Amethyst.md": {
+    "mtime": 1795005485.722037,
+    "seen": 1795027547.9978023,
+    "ast_hash": "711c29f92350782a97d3f4c761d1e270",
+    "semantic_hash": "711c29f92350782a97d3f4c761d1e270"
+  },
+  "clean_data/wiki/Azure_Blade.md": {
+    "mtime": 1795005485.7246044,
+    "seen": 1795027547.9978023,
+    "ast_hash": "de38894a31b096713a4f169fac649c71",
+    "semantic_hash": "de38894a31b096713a4f169fac649c71"
+  },
+  "clean_data/wiki/Combat_Screen.md": {
+    "mtime": 1795005485.7312546,
+    "seen": 1795027547.9978023,
+    "ast_hash": "cbbdedc7fe9d22b9a80c056896904ab5",
+    "semantic_hash": "cbbdedc7fe9d22b9a80c056896904ab5"
+  },
+  "clean_data/wiki/Consumable.md": {
+    "mtime": 1795005485.733258,
+    "seen": 1795027547.9978023,
+    "ast_hash": "ebafa5a5d4b0ad581d80891a6b8e7258",
+    "semantic_hash": "ebafa5a5d4b0ad581d80891a6b8e7258"
+  },
+  "clean_data/wiki/Consumables.md": {
+    "mtime": 1795005485.7352576,
+    "seen": 1795027547.9978023,
+    "ast_hash": "e3d0120d1cb51c81d19cb27d257ba253",
+    "semantic_hash": "e3d0120d1cb51c81d19cb27d257ba253"
+  },
+  "clean_data/wiki/Consummables.md": {
+    "mtime": 1795005485.737775,
+    "seen": 1795027547.9978023,
+    "ast_hash": "c33d0536d517d6ca01c7d2ae66e921f5",
+    "semantic_hash": "c33d0536d517d6ca01c7d2ae66e921f5"
+  },
+  "clean_data/wiki/Crystal_Affixes.md": {
+    "mtime": 1795005485.7461116,
+    "seen": 1795027547.9978023,
+    "ast_hash": "c8cbe3ed7c67993a1a34c6f6d48351f4",
+    "semantic_hash": "c8cbe3ed7c67993a1a34c6f6d48351f4"
+  },
+  "clean_data/wiki/Crystals.md": {
+    "mtime": 1795005485.7568035,
+    "seen": 1795027547.9978023,
+    "ast_hash": "9cee2fd109eec36eebba38d9e5657435",
+    "semantic_hash": "9cee2fd109eec36eebba38d9e5657435"
+  },
+  "clean_data/wiki/Dictionary.md": {
+    "mtime": 1795005485.8176434,
+    "seen": 1795027547.9978023,
+    "ast_hash": "b048f48209bec9833b9649ee17661cea",
+    "semantic_hash": "b048f48209bec9833b9649ee17661cea"
+  },
+  "clean_data/wiki/DungeonQuest_Wiki.md": {
+    "mtime": 1795005485.826354,
+    "seen": 1795027547.9978023,
+    "ast_hash": "2367cdc7fa991531f74f8b7d8c604af6",
+    "semantic_hash": "2367cdc7fa991531f74f8b7d8c604af6"
+  },
+  "clean_data/wiki/Dungeon_Quest_Ideas.md": {
+    "mtime": 1795005485.8202965,
+    "seen": 1795027547.9978023,
+    "ast_hash": "be2833e00a4acec471413b9c56a2baef",
+    "semantic_hash": "be2833e00a4acec471413b9c56a2baef"
+  },
+  "clean_data/wiki/Elements.md": {
+    "mtime": 1795005485.8319445,
+    "seen": 1795027547.9978023,
+    "ast_hash": "5f0408e628ef75f250aafb6c76c5670f",
+    "semantic_hash": "5f0408e628ef75f250aafb6c76c5670f"
+  },
+  "clean_data/wiki/Equipments.md": {
+    "mtime": 1795005485.8721557,
+    "seen": 1795027547.9978023,
+    "ast_hash": "d173b31266aad6b74f38b80ce8ff86a5",
+    "semantic_hash": "d173b31266aad6b74f38b80ce8ff86a5"
+  },
+  "clean_data/wiki/Feats.md": {
+    "mtime": 1795005485.8817177,
+    "seen": 1795027547.9978023,
+    "ast_hash": "b4840d374959f54ebd3c2362755ac7d0",
+    "semantic_hash": "b4840d374959f54ebd3c2362755ac7d0"
+  },
+  "clean_data/wiki/Golexs_Gauntlet.md": {
+    "mtime": 1795005485.8837168,
+    "seen": 1795027547.9978023,
+    "ast_hash": "6007fd4f08438e108ac92aac5691c0bd",
+    "semantic_hash": "6007fd4f08438e108ac92aac5691c0bd"
+  },
+  "clean_data/wiki/Heroic_Skills.md": {
+    "mtime": 1795005485.920062,
+    "seen": 1795027547.9978023,
+    "ast_hash": "281793649acc4950179916db9b5192b8",
+    "semantic_hash": "281793649acc4950179916db9b5192b8"
+  },
+  "clean_data/wiki/Inventory.md": {
+    "mtime": 1795005485.9246106,
+    "seen": 1795027547.9978023,
+    "ast_hash": "236d96ec5f158ae4c120b6d32387de7c",
+    "semantic_hash": "236d96ec5f158ae4c120b6d32387de7c"
+  },
+  "clean_data/wiki/Items.md": {
+    "mtime": 1795005485.9351451,
+    "seen": 1795027547.9978023,
+    "ast_hash": "42db26096566003d041b7699349860c4",
+    "semantic_hash": "42db26096566003d041b7699349860c4"
+  },
+  "clean_data/wiki/LegendEx.md": {
+    "mtime": 1795005485.9387808,
+    "seen": 1795027547.9978023,
+    "ast_hash": "40074484aca721d651d475319cb9f03b",
+    "semantic_hash": "40074484aca721d651d475319cb9f03b"
+  },
+  "clean_data/wiki/LegendEx_Rogue.md": {
+    "mtime": 1795005485.9569619,
+    "seen": 1795027547.9978023,
+    "ast_hash": "420ebc7c4337200b3958a90f1cfff0f3",
+    "semantic_hash": "420ebc7c4337200b3958a90f1cfff0f3"
+  },
+  "clean_data/wiki/LegendEx_Warrior.md": {
+    "mtime": 1795005485.975279,
+    "seen": 1795027547.9978023,
+    "ast_hash": "880049c715f76895115d74be6840f245",
+    "semantic_hash": "880049c715f76895115d74be6840f245"
+  },
+  "clean_data/wiki/LegendEx_Wizard.md": {
+    "mtime": 1795005485.9959795,
+    "seen": 1795027547.9978023,
+    "ast_hash": "656332aea31119eebae8d55e91f27be1",
+    "semantic_hash": "656332aea31119eebae8d55e91f27be1"
+  },
+  "clean_data/wiki/Merchant.md": {
+    "mtime": 1795005486.023561,
+    "seen": 1795027547.9978023,
+    "ast_hash": "41c94a08d555367a9913d3214f1a7e0e",
+    "semantic_hash": "41c94a08d555367a9913d3214f1a7e0e"
+  },
+  "clean_data/wiki/Mythics.md": {
+    "mtime": 1795005486.0455897,
+    "seen": 1795027547.9978023,
+    "ast_hash": "93b759278a870a537497c8a53a3d126d",
+    "semantic_hash": "93b759278a870a537497c8a53a3d126d"
+  },
+  "clean_data/wiki/Mythstones.md": {
+    "mtime": 1795005486.0653782,
+    "seen": 1795027547.9978023,
+    "ast_hash": "483857b66a4452e09327519e15c50c9a",
+    "semantic_hash": "483857b66a4452e09327519e15c50c9a"
+  },
+  "clean_data/wiki/Natures.md": {
+    "mtime": 1795005486.0701258,
+    "seen": 1795027547.9978023,
+    "ast_hash": "29067e314e32575f204c755b7e782275",
+    "semantic_hash": "29067e314e32575f204c755b7e782275"
+  },
+  "clean_data/wiki/Patchnotes.md": {
+    "mtime": 1795005486.1223407,
+    "seen": 1795027547.9978023,
+    "ast_hash": "96c77fd4af0df1ef973b701773e33c40",
+    "semantic_hash": "96c77fd4af0df1ef973b701773e33c40"
+  },
+  "clean_data/wiki/Pets.md": {
+    "mtime": 1795005486.135952,
+    "seen": 1795027547.9978023,
+    "ast_hash": "675333802a9be1c5493cfd61ea2d211d",
+    "semantic_hash": "675333802a9be1c5493cfd61ea2d211d"
+  },
+  "clean_data/wiki/Potions.md": {
+    "mtime": 1795005486.139472,
+    "seen": 1795027547.9978023,
+    "ast_hash": "643939027b07047e0830e992d856dac4",
+    "semantic_hash": "643939027b07047e0830e992d856dac4"
+  },
+  "clean_data/wiki/Rogue.md": {
+    "mtime": 1795005486.153885,
+    "seen": 1795027547.9978023,
+    "ast_hash": "c2527a9a79ea6a4ebd5c66d66d967c54",
+    "semantic_hash": "c2527a9a79ea6a4ebd5c66d66d967c54"
+  },
+  "clean_data/wiki/Rogues.md": {
+    "mtime": 1795005486.1605363,
+    "seen": 1795027547.9978023,
+    "ast_hash": "18b127cbf088c00fe77ef95960a73873",
+    "semantic_hash": "18b127cbf088c00fe77ef95960a73873"
+  },
+  "clean_data/wiki/Stats.md": {
+    "mtime": 1795005486.1655343,
+    "seen": 1795027547.9978023,
+    "ast_hash": "0ab15ab64d6a43476c1a34aca2ce2b9a",
+    "semantic_hash": "0ab15ab64d6a43476c1a34aca2ce2b9a"
+  },
+  "clean_data/wiki/Warrior.md": {
+    "mtime": 1795005486.181889,
+    "seen": 1795027547.9978023,
+    "ast_hash": "5ec3e25fd5f317441991cbc46fb9e24b",
+    "semantic_hash": "5ec3e25fd5f317441991cbc46fb9e24b"
+  },
+  "clean_data/wiki/Warriors.md": {
+    "mtime": 1795005486.1864035,
+    "seen": 1795027547.9978023,
+    "ast_hash": "2268cbb373ff2523de1eade6be4bc040",
+    "semantic_hash": "2268cbb373ff2523de1eade6be4bc040"
+  },
+  "clean_data/wiki/Wizard.md": {
+    "mtime": 1795005486.1979647,
+    "seen": 1795027547.9978023,
+    "ast_hash": "58a351bce3eb9f3911a9967f1eb8b3bc",
+    "semantic_hash": "58a351bce3eb9f3911a9967f1eb8b3bc"
+  }
+}

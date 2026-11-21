@@ -1,0 +1,159 @@
+---
+title: "Items"
+source: "https://dungeonquest.fandom.com/wiki/Items"
+category: "Gear (LegendEx, Sets, Equipment)"
+related: []
+---
+
+Wizard
+
+- 1: Found anywhere
+- 2: Found anywhere
+- 3: Found anywhere
+- 4: Found anywhere
+- 5: Found anywhere
+- 6: Found anywhere
+- 7: Found anywhere
+- 8: Found anywhere
+- 9: Found past floor 6
+- 10: Found past floor 11
+- 11: Found past floor 16
+- 12: Found past floor 21
+- 13: Found near lava past floor 20
+- 14: Found near lava past floor 20
+- 15: Found near lava past floor 20
+- 16: Found near lava past floor 20
+- 17: Found near lava past floor 20
+- 18: Found near lava past floor 20
+- 19: Found anywhere
+- 20: Found anywhere
+- 21: Found past floor 6
+- 22: Found past floor 21
+- 23: Found in the snow
+- 24: Found in the snow
+- 25: Found in the snow past floor 11
+- 26: Found in the snow past floor 16
+- 27: Found from powerful enemies past floor 100
+- 28: Found from powerful enemies past floor 100
+- 29: Found from powerful enemies past floor 100
+- 30: Found from powerful enemies past floor 100
+- 31: Found from powerful enemies past floor 100
+- 32: Found past floor 20
+- 33: Found past floor 20
+- 34: Found past floor 250
+- 35: Found past floor 250
+- 36: Found past floor 250
+- 37: Found past floor 250
+- 38: Found past floor 40
+- 39: Found past floor 40
+- 40: Found past floor 40
+- 41: Found past floor 40
+- 42: Found past floor 100
+- 43: Found past floor 100
+- 44: Found past floor 100
+- 45: Found past floor 100
+- 46: Found past floor 100
+- 47: Found past floor 100
+- 48: Found in the desert
+- 49: Found in the desert past floor 6
+- 50: Found in the desert past floor 16
+- 51: Found in the desert past floor 21
+- 52: Found in the forest
+- 53: Found in the forest
+- 54: Found in the forest past floor 16
+- 55: Found in the forest past floor 21
+- 56: Found past floor 150
+- 57: Found past floor 150
+- 58: Found past floor 150
+- 59: Found past floor 150
+- 60: Found past floor 150
+- 61: Found past floor 150
+- 62: Found past floor 150
+- 63: Found past floor 150
+- 64: Found anywhere
+- 65: Found anywhere
+- 66: Found past floor 16
+- 67: Found past floor 21
+- 68: Found anywhere
+- 69: Found anywhere
+- 70: Found past floor 300
+- 71: Found past floor 100
+- 72: Found past floor 100
+- 73: Found past floor 100
+- 74: Found past floor 100
+- 75: Found past floor 20
+- 76: Found past floor 20
+- 77: Found anywhere
+- 78: Found anywhere
+- 79: Found anywhere
+- 80: Found anywhere
+- 81: Found anywhere
+- 82: Found anywhere
+- 83: Found anywhere
+- 84: Found anywhere
+- 85: Found past floor 20
+- 86: Found past floor 20
+- 87: Found past floor 20
+- 88: Found past floor 20
+- 89: Found past floor 20
+- 90: Found past floor 20
+- 91: Found anywhere
+- 92: Found anywhere
+- 93: Found past floor 6
+- 94: Found past floor 11
+- 95: Found past floor 16
+- 96: Found past floor 21
+- 97: Found from powerful enemies at least epic difficulty past floor 200
+- 98: Found from powerful enemies at least epic difficulty past floor 200
+- 99: Found from powerful enemies past floor 200
+- 100: Found from powerful enemies past floor 200
+- 101: Found from powerful enemies past floor 200
+- 102: Found from powerful enemies past floor 200
+- 103: Found past floor 350
+- 104: Found past floor 350
+- 105: Found at least mythic 3 difficulty past floor 350
+- 106: Found at least mythic 3 difficulty past floor 350
+- 107: Found at least mythic 3 difficulty past floor 350
+- 108: Found at least mythic 3 difficulty past floor 350
+- 109: Found in battle arena reward chest
+- 110: Found in battle arena reward chest
+- 111: Found in battle arena reward chest
+- 112: Found in battle arena reward chest
+- 113: Found in battle arena reward chest
+- 114: Found in battle arena reward chest
+- 115: Found past floor 400
+- 116: Found past floor 400
+- 117: Found past floor 400
+- 118: Found past floor 400
+- 119: Found past floor 250
+- 120: Found past floor 250
+- 121: Found past floor 250
+- 122: Found past floor 250
+- 123: Found at least mythic 1 difficulty past floor 300
+- 124: Found at least mythic 1 difficulty past floor 300
+- 125: Found at least mythic 1 difficulty past floor 300
+- 126: Found at least mythic 1 difficulty past floor 300
+- 127: Found at least mythic 3 difficulty past floor 400
+- 128: Found at least mythic 3 difficulty past floor 400
+- 129: Found at least mythic 3 difficulty past floor 400
+- 130: Found at least mythic 3 difficulty past floor 400
+- 131: Found past floor 750
+- 132: Found past floor 750
+- 133: Found past floor 750
+- 134: Found at least epic difficulty past floor 600
+- 135: Found at least epic difficulty past floor 600
+- 136: Found at least epic difficulty past floor 600
+- 137: Found at least epic difficulty past floor 600
+- 138: Found at least mythic 3 difficulty past floor 800
+- 139: Found at least mythic 3 difficulty past floor 800
+- 140: Found at least mythic 3 difficulty past floor 800
+- 141: Found at least mythic 3 difficulty past floor 800
+- 142: Found at least mythic 3 difficulty past floor 1000
+- 143: Found at least mythic 3 difficulty past floor 1000
+
+- 144: Found at least mythic 3 difficulty past floor 250
+- 145: Found at least mythic 3 difficulty past floor 250
+- 146: Found at least mythic 3 difficulty past floor 250
+- 147: Found at least mythic 3 difficulty past floor 250
+- 148: Found at least mythic 3 difficulty past floor 250
+- 149: Found at least mythic 3 difficulty past floor 250
